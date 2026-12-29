@@ -8,6 +8,7 @@
  * gratuitamente pela editora.
  */
 
+import fs from "node:fs";
 import { ETMOS } from "../module/config.mjs";
 
 const p = txt => `<p>${txt}</p>`;
@@ -575,90 +576,49 @@ export const origens = {
 /* Pack: etmos-aptidoes (Exemplo de Aptidões — antagonistas)            */
 /* ------------------------------------------------------------------ */
 
+/** Ids e ícones das 10 Aptidões já publicadas (mantidos para não quebrar vínculos). */
+const APTIDOES_ANTIGAS = {
+  "Comunicação de Intenção": [1, "sound"],
+  "Bruto": [2, "statue"],
+  "Habitat Natural": [3, "cave"],
+  "Resistência Fantástica": [4, "mage-shield"],
+  "Ninho": [5, "cave"],
+  "Combatente": [6, "combat"],
+  "Pancada Pesada (Ataque)": [7, "falling"],
+  "Grito Fúnebre (Ataque)": [8, "terror"],
+  "Explosão Mental (Ataque)": [9, "daze"],
+  "Explosão Elemental (Ataque)": [10, "explosion"]
+};
+
+/** Lista de Aptidões e Ataques do livro básico (texto em aptidoes.json). */
+const LISTA_APTIDOES = JSON.parse(
+  fs.readFileSync(new URL("./aptidoes.json", import.meta.url), "utf8")
+);
+
+let proximaAptidao = 11;
 export const aptidoes = {
-  folders: [],
-  items: [
-    {
-      _id: "etmosapt00000001", name: "Comunicação de Intenção",
-      img: "icons/svg/sound.svg",
+  folders: [
+    { _id: "etmosfolaptpass0", name: "Aptidões", folder: null, sort: 100000 },
+    { _id: "etmosfolaptataq0", name: "Ataques", folder: null, sort: 200000 }
+  ],
+  items: LISTA_APTIDOES.map(a => {
+    const [n, icone] = APTIDOES_ANTIGAS[a.nome] ?? [proximaAptidao++, a.ataque ? "combat" : "aura"];
+    const dano = a.ataque ? a.texto.match(/(?:causando|causa|sofrem?|sofrendo) (\d+) Ferimentos?/) : null;
+    return {
+      _id: `etmosapt${String(n).padStart(8, "0")}`,
+      name: a.nome,
+      type: "aptidao",
+      folder: a.ataque ? "etmosfolaptataq0" : "etmosfolaptpass0",
+      img: `icons/svg/${icone}.svg`,
       system: {
-        ehAtaque: false, ferimentos: "",
-        description: p("A criatura consegue distinguir os dialetos Mundanos, independente do idioma, pois se comunica através de intenção, mas não pode ser entendido por seres Mundanos.")
+        ehAtaque: a.ataque,
+        ferimentos: dano ? `${dano[1]} numa Defesa Ineficaz` : "",
+        // "Feito de Terra" é a única que altera um Limite (só com limites automáticos)
+        ajusteFerimentos: a.nome === "Feito de Terra" ? 1 : 0,
+        description: p(a.texto)
       }
-    },
-    {
-      _id: "etmosapt00000002", name: "Bruto",
-      img: "icons/svg/statue.svg",
-      system: {
-        ehAtaque: false, ferimentos: "",
-        description: p("A criatura sofre 1 Ferimento a menos de qualquer fonte.")
-      }
-    },
-    {
-      _id: "etmosapt00000003", name: "Habitat Natural",
-      img: "icons/svg/cave.svg",
-      system: {
-        ehAtaque: false, ferimentos: "",
-        description: p("Enquanto estiver dentro do seu Habitat Natural, a criatura possui um bônus de +1 em seus testes. O Habitat da criatura pode ser: florestas, montanhas, corpos d'água, desertos ou cavernas. Você determina o Habitat da criatura quando monta sua ficha, ao escolher essa Aptidão.")
-      }
-    },
-    {
-      _id: "etmosapt00000004", name: "Resistência Fantástica",
-      img: "icons/svg/mage-shield.svg",
-      system: {
-        ehAtaque: false, ferimentos: "",
-        description: p("A criatura recebe um bônus de +2 em qualquer Teste Contestado contra um efeito mágico.")
-      }
-    },
-    {
-      _id: "etmosapt00000005", name: "Ninho",
-      img: "icons/svg/cave.svg",
-      system: {
-        ehAtaque: false, ferimentos: "",
-        description: p("A criatura pode estabelecer um ninho em um local isolado e seguro de até 200m². Enquanto estiver em seu ninho, ela trata qualquer descanso como Completo, e tem um bônus de +1 em qualquer teste.")
-      }
-    },
-    {
-      _id: "etmosapt00000006", name: "Combatente",
-      img: "icons/svg/combat.svg",
-      system: {
-        ehAtaque: false, ferimentos: "",
-        description: p("A criatura soma um de seus Atributos em suas rolagens de Ataque (Corpo, Mente ou Alma). Escolha qual Atributo será utilizado durante a montagem da ficha da criatura, ao escolher essa Aptidão.")
-      }
-    },
-    {
-      _id: "etmosapt00000007", name: "Pancada Pesada (Ataque)",
-      img: "icons/svg/falling.svg",
-      system: {
-        ehAtaque: true, ferimentos: "2 numa Defesa Ineficaz",
-        description: p("A criatura realiza um Ataque Desarmado contra um alvo em até 1m, causando 2 Ferimentos numa Defesa Ineficaz.")
-      }
-    },
-    {
-      _id: "etmosapt00000008", name: "Grito Fúnebre (Ataque)",
-      img: "icons/svg/terror.svg",
-      system: {
-        ehAtaque: true, ferimentos: "2 numa Defesa Ineficaz (área: 30m)",
-        description: p("Todas as criaturas que ouvem esse grito, em até 30m, sofrem 2 Ferimentos, em uma Defesa Ineficaz e até o final do seu próximo turno estão surdas e suas magias acumulam 1 Ponto de Estresse adicional.")
-      }
-    },
-    {
-      _id: "etmosapt00000009", name: "Explosão Mental (Ataque)",
-      img: "icons/svg/daze.svg",
-      system: {
-        ehAtaque: true, ferimentos: "2 numa Defesa Ineficaz (+2 se acima do Limite de Estresse)",
-        description: p("A criatura realiza 1 Ataque à Distância contra um alvo em até 15m; causando 2 Ferimentos numa Defesa Ineficaz. Se o alvo estiver com Estresse acumulado acima do seu limite ele sofre 2 Ferimentos a mais.")
-      }
-    },
-    {
-      _id: "etmosapt00000010", name: "Explosão Elemental (Ataque)",
-      img: "icons/svg/explosion.svg",
-      system: {
-        ehAtaque: true, ferimentos: "3 numa Defesa Ineficaz (área: 5m, teste de Corpo Dif. 13)",
-        description: p("A criatura causa uma explosão de energia elemental numa área de 5m ao seu redor. Qualquer criatura pega na explosão, realiza um teste de Corpo Dificuldade 13 e sofre 3 Ferimentos numa Defesa Ineficaz. A natureza da explosão elemental pode ser ígneo, gélida, ácida, elétrica ou venenosa.")
-      }
-    }
-  ].map(i => ({ ...i, type: "aptidao" }))
+    };
+  })
 };
 
 export const PACKS = {

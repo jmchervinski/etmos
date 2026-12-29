@@ -9,13 +9,14 @@
           <option value="Intermediária" {{#if (eq system.details.fichaBase "Intermediária")}}selected{{/if}}>Intermediária</option>
           <option value="Avançada" {{#if (eq system.details.fichaBase "Avançada")}}selected{{/if}}>Avançada</option>
           <option value="Orador" {{#if (eq system.details.fichaBase "Orador")}}selected{{/if}}>Orador (usa regras de PJ)</option>
+          <option value="Bestiário" {{#if (eq system.details.fichaBase "Bestiário")}}selected{{/if}}>Bestiário (criatura única)</option>
         </select>
       </label>
       <label>Movimentação <input type="text" name="system.details.movimentacao" value="{{system.details.movimentacao}}" /></label>
       <label class="checkbox">Comunica-se?
         <input type="checkbox" name="system.details.comunicacao" {{#if system.details.comunicacao}}checked{{/if}} />
       </label>
-      <label class="checkbox" title="Fichas Base definem Limites manualmente. Marque para derivar dos Atributos como um Orador.">
+      <label class="checkbox" title="Fichas Base definem Limites manualmente. Marque para calcular pelas regras: criatura 4 + Corpo, Orador 4 + metade do Corpo; Estresse 4 + Alma.">
         Limites automáticos
         <input type="checkbox" name="system.details.limitesAutomaticos" {{#if system.details.limitesAutomaticos}}checked{{/if}} />
       </label>

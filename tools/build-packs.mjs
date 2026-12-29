@@ -7,6 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { compilePack } from "@foundryvtt/foundryvtt-cli";
 import { PACKS, CARD_PACKS, MACRO_PACKS } from "./pack-data.mjs";
+import { bestiario } from "./bestiario.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const SRC = path.join(ROOT, "packs-src");
@@ -129,6 +130,69 @@ for (const [packName, dados] of Object.entries(MACRO_PACKS ?? {})) {
 
   await compilePack(dir, path.join(OUT, packName), { log: false });
   console.log(`OK ${packName}: ${dados.macros.length} macro(s)`);
+}
+
+/* -------- Actor packs (bestiário) -------- */
+for (const [packName, dados] of Object.entries({ "etmos-bestiario": bestiario })) {
+  const dir = path.join(SRC, packName);
+  fs.mkdirSync(dir, { recursive: true });
+  const ids = new Set();
+  const registrar = id => {
+    if (!ID_RE.test(id) || ids.has(id)) throw new Error(`id inválido/duplicado: ${id}`);
+    ids.add(id);
+  };
+
+  for (const f of dados.folders) {
+    registrar(f._id);
+    const doc = {
+      _id: f._id,
+      _key: `!folders!${f._id}`,
+      name: f.name,
+      type: "Actor",
+      folder: f.folder ?? null,
+      sorting: "m",
+      sort: f.sort ?? 0,
+      color: null,
+      flags: {}
+    };
+    fs.writeFileSync(path.join(dir, `folder-${f._id}.json`), JSON.stringify(doc, null, 2));
+  }
+
+  dados.actors.forEach((a, idx) => {
+    registrar(a._id);
+    // Itens embutidos são entradas próprias: !actors.items!<ator>.<item>
+    const items = a.items.map((i, n) => {
+      registrar(i._id);
+      return {
+        ...i,
+        _key: `!actors.items!${a._id}.${i._id}`,
+        effects: [],
+        folder: null,
+        sort: (n + 1) * 100000,
+        flags: {},
+        ownership: { default: 0 }
+      };
+    });
+    const doc = {
+      _id: a._id,
+      _key: `!actors!${a._id}`,
+      name: a.name,
+      type: "npc",
+      img: a.img,
+      folder: a.folder,
+      system: a.system,
+      prototypeToken: { name: a.name, texture: { src: a.img }, disposition: -1, actorLink: false },
+      items,
+      effects: [],
+      sort: (idx + 1) * 100000,
+      flags: {},
+      ownership: { default: 0 }
+    };
+    fs.writeFileSync(path.join(dir, `actor-${a._id}.json`), JSON.stringify(doc, null, 2));
+  });
+
+  await compilePack(dir, path.join(OUT, packName), { log: false });
+  console.log(`OK ${packName}: ${dados.folders.length} pastas, ${dados.actors.length} criaturas`);
 }
 
 console.log("Compêndios gerados em packs/");

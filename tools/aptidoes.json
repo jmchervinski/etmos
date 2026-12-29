@@ -1,0 +1,367 @@
+[
+ {
+  "nome": "Ser Fantástico",
+  "ataque": false,
+  "texto": "A criatura não consegue existir no Mundano sem um Totem ou Santuário. Fora dessas condições, a criatura desaparece do Mundano e retorna ao Fantástico ao final de um número de minutos igual ao seu Atributo Corpo. Ao reaparecer no Fantástico ela sofre 2 Ferimentos, mas não ultrapassa do seu Limite, e acumula Pontos de Estresse até ficar no seu Limite; se já estiver acima do seu Limite, ela não acumula."
+ },
+ {
+  "nome": "Comunicação de Intenção",
+  "ataque": false,
+  "texto": "A criatura consegue distinguir os dialetos Mundanos, independente do idioma, pois se comunica através de intenção, mas não pode ser entendido por seres Mundanos."
+ },
+ {
+  "nome": "Bruto",
+  "ataque": false,
+  "texto": "A criatura sofre 1 Ferimento a menos de qualquer fonte."
+ },
+ {
+  "nome": "Escalador",
+  "ataque": false,
+  "texto": "A criatura consegue escalar quaisquer superfícies tão rapidamente quanto se movimenta."
+ },
+ {
+  "nome": "Nado",
+  "ataque": false,
+  "texto": "A criatura consegue nadar tão rapidamente quanto se movimenta."
+ },
+ {
+  "nome": "Habitat Natural",
+  "ataque": false,
+  "texto": "Enquanto estiver dentro do seu Habitat Natural, a criatura possui um bônus de +1 em seus testes. O Habitat da criatura pode ser: florestas, montanhas, corpos d’água, desertos ou cavernas. Você determina o Habitat da criatura quando monta sua ficha, ao escolher essa Aptidão."
+ },
+ {
+  "nome": "Pés Virados",
+  "ataque": false,
+  "texto": "A criatura possui os pés virados para trás. Para seguir rastros da criatura é necessário um Teste de Sobrevivência Dificuldade 12."
+ },
+ {
+  "nome": "Resistência Fantástica",
+  "ataque": false,
+  "texto": "A criatura recebe um bônus de +2 em qualquer Teste Contestado contra um efeito mágico."
+ },
+ {
+  "nome": "Combatente",
+  "ataque": false,
+  "texto": "A criatura soma um de seus Atributos em suas rolagens de Ataque (Corpo, Mente ou Alma). Escolha qual Atributo será utilizado durante a montagem da ficha da criatura, ao escolher essa Aptidão."
+ },
+ {
+  "nome": "Estudioso",
+  "ataque": false,
+  "texto": "A criatura estudou os Mundanos e consegue entender seu Dialeto e se fazer entendido aos Mundanos, além de poder ter conhecimentos sobre a cultura Mundana ou dos Mundanos no Fantástico."
+ },
+ {
+  "nome": "Orador",
+  "ataque": false,
+  "texto": "A criatura possui conhecimentos sobre Etmos e sabe conjurar magias. Ela possui um Grimório com de 1 a 3 Funções; de 2 a 4 Objetos; e de 3 a 5 Características, e conhece todos os Complementos. Você define as Partículas exatas deste Grimório durante a criação da ficha ao escolher essa Aptidão."
+ },
+ {
+  "nome": "Ninho",
+  "ataque": false,
+  "texto": "A criatura pode estabelecer um ninho em um local isolado e seguro de até 200m². Enquanto estiver em seu ninho, ela trata qualquer descanso como Completo, e tem um bônus de +1 em qualquer teste."
+ },
+ {
+  "nome": "Imunidade ígnea/gélida/elétrica/ácida/venenosa",
+  "ataque": false,
+  "texto": "A criatura não sofre Ferimentos que sejam provocados pelo elemento e não sofre seus efeitos."
+ },
+ {
+  "nome": "Suscetibilidade ígnea/gélida/elétrica/ácida/venenosa",
+  "ataque": false,
+  "texto": "A criatura sofre 1 Ferimento extra que seja provocado pelo elemento."
+ },
+ {
+  "nome": "Flutuante",
+  "ataque": false,
+  "texto": "A criatura permanece flutuando a todo momento e pode se movimentar dessa forma."
+ },
+ {
+  "nome": "Manifestação Amigável",
+  "ataque": false,
+  "texto": "Ao final do seu turno, qualquer outra criatura aliada em até 2m recupera 1 Ferimento. Esta criatura sofre 1 Ferimento para cada Ferimento recuperado dessa forma."
+ },
+ {
+  "nome": "Instável",
+  "ataque": false,
+  "texto": "Quando chegar ao seu limite de Ferimentos a criatura explode, liberando a energia mágica contida em si. Todas as criaturas em até 2m sofrem 1 Ferimento."
+ },
+ {
+  "nome": "Frágil",
+  "ataque": false,
+  "texto": "A criatura sofre 1 Ferimento a mais de qualquer fonte que não seja de si própria."
+ },
+ {
+  "nome": "Morto Vivo",
+  "ataque": false,
+  "texto": "A menos que tenha sido queimado por completo, ou tido sua cabeça arrancada ou destruída, a criatura pode passar do seu limite de Ferimentos sem morrer, mas sofre um demérito de -1 em todas as suas rolagens enquanto acima do seu limite de Ferimentos."
+ },
+ {
+  "nome": "Toque Amaldiçoado",
+  "ataque": false,
+  "texto": "Essa criatura pode espalhar qualquer maldição, doença ou condição sobrenatural que a aflija através do contato com sua pele."
+ },
+ {
+  "nome": "Mordida Infecciosa",
+  "ataque": false,
+  "texto": "Essa criatura pode espalhar qualquer maldição, doença ou condição sobrenatural que a aflija através de uma mordida."
+ },
+ {
+  "nome": "Presença Contaminante",
+  "ataque": false,
+  "texto": "Apenas estar perto dessa criatura é potencialmente perigoso. Qualquer maldição, doença ou condição sobrenatural que aflija essa criatura pode ser transmitida para qualquer outra criatura que se aproxime em até 10m dela."
+ },
+ {
+  "nome": "Maldição do Morto Vivo",
+  "ataque": false,
+  "texto": "Se a criatura afetada por essa maldição morrer, ela retorna como um Morto Vivo Simples após 1 hora. Ela continua afetada por essa maldição."
+ },
+ {
+  "nome": "Horda",
+  "ataque": false,
+  "texto": "O coletivo de diversos Mortos Vivos é chamado de Horda. Uma Horda é composta por no mínimo 15 Mortos Vivos que estejam até 50m um do outro e cresce exponencialmente. Uma Horda de pelo menos 50 membros constitui um Santuário Espontâneo Rank 5."
+ },
+ {
+  "nome": "Licantropia",
+  "ataque": false,
+  "texto": "Um ser que possua Licantropia se transforma em um Lobisomem, uma Fera Intermediária, toda lua cheia. Ele perde controle de suas ações e torna-se um predador sedento por sangue, não fazendo distinção entre antigos amigos ou inimigos. Ela retorna ao normal apenas no próximo nascer do sol. Não há métodos conhecidos para se livrar dessa condição."
+ },
+ {
+  "nome": "Rompante Emocional",
+  "ataque": false,
+  "texto": "Se a criatura estiver afetada pela condição de Licantropia, ela também pode se transformar em um Lobisomem durante momentos de grande estresse emocional, não apenas durante a Lua Cheia. Ela retorna ao normal apenas no próximo nascer do sol."
+ },
+ {
+  "nome": "Devoto Lunar",
+  "ataque": false,
+  "texto": "Enquanto estiver sob a luz da lua cheia a criatura é considerada estar dentro de um Santuário Espontâneo Rank 1. Ela também recebe um bônus de +1 em qualquer teste que faça."
+ },
+ {
+  "nome": "Predador Ágil",
+  "ataque": false,
+  "texto": "Quando realizar um Ataque Desarmado, a criatura pode realizar outro ataque Ataque Desarmado, logo em seguida. Isso pode ser feito apenas 1 vez extra por rodada."
+ },
+ {
+  "nome": "Atrás do Espelho",
+  "ataque": false,
+  "texto": "A criatura existe em uma dimensão paralela exclusiva, que só pode ser vista através de espelhos. Nenhum ser consegue adentrar tal dimensão nem por meios mágicos, e a criatura não pode deixá-la. Ela consegue se manifestar em espelhos tanto no Mundano quanto no Fantástico e ver e afetar qualquer coisa ou pessoa que esteja sendo refletida. Só pode ser afetada enquanto estiver se manifestando em um espelho, e nenhum efeito ou fenômeno físico e tátil consegue afetá-la. Só é afetada por efeitos espirituais ou mentais."
+ },
+ {
+  "nome": "Possessão Espelhada",
+  "ataque": false,
+  "texto": "Se possuir a habilidade “Vida atrás do espelho”, esta criatura pode possuir um ser que passe mais de 5 minutos observando o espelho onde está se manifestando. O ser faz um Teste Contestado Mente-Alma, e numa falha, é considerado possuído, e todos seus movimentos passam a ser controlados pela criatura. A criatura pode conjurar qualquer magia que o ser possuído pudesse. A possessão se encerra se o espelho for destruído, ou se esta criatura optar. Apenas um ser pode estar possuído dessa forma por vez."
+ },
+ {
+  "nome": "Presença Aterradora",
+  "ataque": false,
+  "texto": "Qualquer oponente que tente afetar diretamente esta criatura com magias acumula 1 Ponto de Estresse adicional."
+ },
+ {
+  "nome": "Invisibilidade Sutil",
+  "ataque": false,
+  "texto": "Enquanto estiver sem se movimentar, a criatura pode suprimir sua presença e permanecer invisível ao olho nu."
+ },
+ {
+  "nome": "Telepatia",
+  "ataque": false,
+  "texto": "Consegue se comunicar telepaticamente com qualquer ser até 30m dela, que tenha ao menos valor 1 em seu Atributo Mente. Elas não precisam falar o mesmo idioma para serem compreendidas, mas devem possuir a capacidade de se comunicar."
+ },
+ {
+  "nome": "Metamorfo",
+  "ataque": false,
+  "texto": "Consegue alterar sua própria forma física e aparência. Ela não consegue crescer novos apêndices ou membros, mas pode aumentar e reduzir sua altura em até 1m, alterar sua cor de pele e sua estrutura óssea."
+ },
+ {
+  "nome": "Alimento Psíquico",
+  "ataque": false,
+  "texto": "A criatura se alimenta de pensamentos e energia psíquica em geral. Ela pode gastar 1 hora se alimentando da mente de uma criatura incapacitada, que perde 1 ponto em seu Atributo Mente. Caso se alimente da mente de uma criatura cujo Atributo Mente seja 0, a criatura morre. A criatura que perder pontos de Mente dessa forma recupera 1 ponto ao final de cada Descanso Completo com Tratamento Médico."
+ },
+ {
+  "nome": "Feito de Fogo",
+  "ataque": false,
+  "texto": "Qualquer criatura que entre em contato com o corpo desta criatura, mesmo que fazendo ou levando Ataques Desarmados, sofre 1 Ferimento."
+ },
+ {
+  "nome": "Fogo Intenso",
+  "ataque": false,
+  "texto": "A temperatura ao redor desta criatura é tão alta que objetos pequenos e secos entram em ignição em questão de 1 minuto. Qualquer outra criatura que inicie seu turno em até 5m desta sofre 1 Ferimento."
+ },
+ {
+  "nome": "Feito de Água",
+  "ataque": false,
+  "texto": "Após realizar um Ataque Desarmado que teve uma Defesa Ineficaz, esta criatura pode usar sua ação de Interagir com o Ambiente para prender o alvo em seu corpo. A criatura presa não pode se movimentar, e pode tentar se livrar mediante um sucesso em um Teste Contestado Corpo-Corpo, ao usar sua ação de Interagir com o Ambiente. Uma criatura presa dessa forma acumula 1 Ponto de Estresse ao final de cada um dos seus turnos."
+ },
+ {
+  "nome": "Borrasca",
+  "ataque": false,
+  "texto": "A criatura consegue controlar e produzir gelo. A temperatura ao seu redor cai drasticamente, e qualquer criatura em até 10m dela perde 3m da sua movimentação."
+ },
+ {
+  "nome": "Feito de Terra",
+  "ataque": false,
+  "texto": "A criatura sofre 1 Ferimento a menos de qualquer fonte e aumenta seu Limite de Ferimentos em 1."
+ },
+ {
+  "nome": "Tremores",
+  "ataque": false,
+  "texto": "A movimentação desta criatura causa tremores devido a seu peso imenso e seu controle sobre o elemento terra. Quando ela se movimenta, cada criatura que esteja em até 5m realiza um Teste de Corpo Dificuldade 10; numa falha, a criatura afetada é derrubada e fica caída no chão, precisando usar da sua ação de Interagir com o Ambiente para se levantar."
+ },
+ {
+  "nome": "Feita de Ar",
+  "ataque": false,
+  "texto": "A criatura não pode ser segurada, amarrada ou restrita por meios físicos. Ela também pode se movimentar 5m a mais e consegue se mover através de qualquer espaço, por mais apertado que seja. A criatura também pode voar livremente pelo ar, com a mesma velocidade que se movimenta."
+ },
+ {
+  "nome": "Tempestuoso",
+  "ataque": false,
+  "texto": "A criatura consegue controlar e produzir eletricidade a bel vontade. Seus Ataques Desarmados causam 1 Ferimento a mais."
+ },
+ {
+  "nome": "Criado por Encantamento",
+  "ataque": false,
+  "texto": "Esta criatura foi criada magicamente. Ela não pode se movimentar nem tomar ações no Mundano, a menos que esteja dentro de um Santuário, ou em contato direto com um Totem ou com alguém portando um."
+ },
+ {
+  "nome": "Apenas Corpo",
+  "ataque": false,
+  "texto": "A criatura não possui mente ou alma, não podendo ser afetada por efeitos desse tipo. Essa habilidade só pode estar presente na ficha de uma criatura cujo valor de Alma e Mente seja 0."
+ },
+ {
+  "nome": "Desígnios",
+  "ataque": false,
+  "texto": "Esta criatura apenas age de acordo com as ordens de seu criador, ou quem seu criador ordenou que ela obedecesse. Ela realiza a tarefa ao máximo de sua capacidade até ser destruída ou receber uma nova ordem."
+ },
+ {
+  "nome": "Voo",
+  "ataque": false,
+  "texto": "A criatura pode se movimentar livremente pelo ar, com sua movimentação natural."
+ },
+ {
+  "nome": "Intangível",
+  "ataque": false,
+  "texto": "A criatura não possui um corpo físico e não pode ser tocada. Ela não recebe Ferimentos de qualquer fonte que requeira contato físico. Ela também consegue atravessar qualquer parede ou objeto não encantado. Para interagir com objetos ou pessoas, a criatura abre mão de sua intangibilidade. Sempre que a criatura realizar um Ataque Desarmado, ela perde sua habilidade “Intangível” até o começo do seu próximo turno."
+ },
+ {
+  "nome": "Intangibilidade momentânea",
+  "ataque": false,
+  "texto": "A criatura consegue tornar seu corpo intangível por alguns segundos e atravessar qualquer objeto sólido. Se atravessar outra criatura dessa forma, a criatura sofre 1 Ferimento e acumula 1 Ponto de Estresse. Uma criatura só pode sofrer Ferimentos e acumular Estresse dessa forma uma vez por turno."
+ },
+ {
+  "nome": "Aparar",
+  "ataque": false,
+  "texto": "A dificuldade para acertar essa criatura com Ataques não Mágicos sobe em 2."
+ },
+ {
+  "nome": "Venenosa",
+  "ataque": false,
+  "texto": "A criatura secreta uma substância altamente venenosa de sua pele. Qualquer ser que entrar em contato com o veneno sofre 1 Ferimento. O veneno pode ser administrado por seus Ataques Desarmados ou através do toque."
+ },
+ {
+  "nome": "Veneno Incapacitante",
+  "ataque": false,
+  "texto": "Se um ser sofrer Ferimentos devido ao veneno proveniente desta criatura, o alvo deve realizar um Teste de Corpo Dificuldade 8. Numa falha, em seu próximo turno, o ser afetado pode apenas se Movimentar e Interagir com o Ambiente."
+ },
+ {
+  "nome": "Aroma Inebriante",
+  "ataque": false,
+  "texto": "A criatura secreta esporos, feromônios ou apenas um forte cheiro. Ela consegue intensificar o Aroma a ponto de deixá-lo enojante. Qualquer criatura que respire, em até 15m, acumula 1 Ponto de Estresse no começo de cada um de seus turnos enquanto estiverem na área."
+ },
+ {
+  "nome": "Brotamento",
+  "ataque": false,
+  "texto": "Como parte da sua ação de movimento, a criatura consegue murchar e aparecer novamente em outro lugar. Ela reaparece em um local a até 10m de seu local original."
+ },
+ {
+  "nome": "Telecinesia",
+  "ataque": false,
+  "texto": "Movimentar qualquer objeto ou pessoa de até 300Kg que ela possa ver, em até 30m dela. Ela utiliza o Atributo Mente em testes que envolvam essa Habilidade. Só pode ser usada fora de combates (para uso em combates, Telecinesia (Ataque). Ataques são Aptidões que ocorrem como ações durante um turno de combate. Alguns utilizarão a Ação de Ataque não Mágico, outros podem utilizar Interagir com o Ambiente. Se um Ataque ocorrer em uma cena que não é de combate, esta cena se torna um combate. O narrador pode ajustar as habilidades e conceitos para melhor encaixarem na sua história. Sinta-se livre para mexer nos ataques como preferir, ou criar seus próprios!"
+ },
+ {
+  "nome": "Pancada (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque Desarmado contra um alvo em até 1m, causando 1 Ferimento numa Defesa Ineficaz"
+ },
+ {
+  "nome": "Pancada Pesada (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque Desarmado contra um alvo em até 1m, causando 2 Ferimentos numa Defesa Ineficaz"
+ },
+ {
+  "nome": "Mordida (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque Desarmado contra um alvo em até 1m, causando 2 Ferimentos numa Defesa Ineficaz"
+ },
+ {
+  "nome": "Mordida Pesada (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque Desarmado contra um alvo em até 1m, causando 3 Ferimentos numa Defesa Ineficaz"
+ },
+ {
+  "nome": "Arma Branca (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque de Arma Branca contra um alvo em até 2m, causando 3 Ferimentos numa Defesa Ineficaz"
+ },
+ {
+  "nome": "Arma de Fogo (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque à Distância contra um alvo em até 10m, causando 3 Ferimentos numa Defesa Ineficaz"
+ },
+ {
+  "nome": "Arma de Fogo Pesada (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque à Distância contra um alvo em até 10m, causando 4 Ferimentos numa Defesa Ineficaz"
+ },
+ {
+  "nome": "Constringir (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque Desarmado contra um alvo a até 1m; causando 2 Ferimentos numa Defesa Ineficaz. A criatura também envolve, prende e constringe seu alvo. Apenas 1 criatura pode estar presa dessa forma e sofre 1 Ferimento no começo de cada um dos turnos da criatura que a prende. Enquanto estiver constrito, o alvo não pode se movimentar, nem usar objetos ou fazer ataques. Ela só pode interagir com o ambiente para tentar escapar ao ser bem sucedida em um Teste Contestado Corpo-Corpo."
+ },
+ {
+  "nome": "Grito Fúnebre (Ataque)",
+  "ataque": true,
+  "texto": "Todas as criaturas que ouvem esse grito, em até 30m, sofrem 2 Ferimentos, em uma Defesa Ineficaz e até o final do seu próximo turno estão surdas e suas magias acumulam 1 Ponto de Estresse adicional."
+ },
+ {
+  "nome": "Telecinesia (Ataque)",
+  "ataque": true,
+  "texto": "A criatura utiliza sua telecinese para arremessar um objeto inanimado de até 300Kg contra um alvo que ela possa ver. Ela realiza um Ataque à Distância contra o alvo, causando 3 Ferimentos numa Defesa Ineficaz. Pode usar esse ataque como ação de Ataque não Mágico ou de Interagir com o Ambiente"
+ },
+ {
+  "nome": "Explosão Mental (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza 1 Ataque à Distância contra um alvo em até 15m; causando 2 Ferimentos numa Defesa Ineficaz. Se o alvo estiver com Estresse acumulado acima do seu limite ele sofre 2 Ferimentos a mais."
+ },
+ {
+  "nome": "Incitar (Ataque)",
+  "ataque": true,
+  "texto": "A criatura incita uma enxurrada de pensamentos intrusivos e contraditórios na mente de outra criatura que ela possa ver. O alvo deve realizar um Teste de Mente Dificuldade 11; numa falha a criatura acumula 2 Pontos de Estresse e não pode usar sua ação para Interagir com o Ambiente até o final do seu próximo turno. Em um sucesso o alvo acumula apenas 1 Ponto de Estresse e não sofre outros efeitos. Se a criatura afetada estiver incapacitada ou dormindo, ela falha automaticamente no Teste. Pode usar esse ataque como ação de Ataque não Mágico ou de Interagir com o Ambiente"
+ },
+ {
+  "nome": "Abduzir (Ataque)",
+  "ataque": true,
+  "texto": "A criatura acumula 2 Pontos de Estresse e transporta outra criatura incapacitada, que esteja acima do seu limite de Pontos de Estresse e que esteja tocando, para seu ninho."
+ },
+ {
+  "nome": "Possessão (Ataque)",
+  "ataque": true,
+  "texto": "A criatura pode tentar possuir um ser vivo que ela possa tocar. O alvo faz um Teste Contestado Corpo-Alma. Se falhar, o alvo está possuído e todos seus movimentos são controlados por quem a possui. A criatura pode usar suas habilidades, mas não pode forçá-la a conjurar magias. O ser possuído pode usar sua ação de Interagir com o Ambiente para refazer o Teste Contestado Corpo-Alma para tentar se livrar da possessão."
+ },
+ {
+  "nome": "Toque Arrepiante (Ataque)",
+  "ataque": true,
+  "texto": "A criatura realiza um Ataque Desarmado contra um alvo em até 1m, causando 1 Ferimento numa Defesa Ineficaz; o alvo também acumula 3 Pontos de Estresse."
+ },
+ {
+  "nome": "Enervar (Ataque)",
+  "ataque": true,
+  "texto": "A criatura conturba a energia do ambiente para afetar a Alma de outra criatura. Ela realiza 1 Ataque Desarmado contra um alvo em até 10m; sofrendo 2 Ferimentos numa Defesa Ineficaz. O alvo também acumula Pontos de Estresse igual ao valor de Alma +1 da criatura"
+ },
+ {
+  "nome": "Golpe de Raízes (Ataque)",
+  "ataque": true,
+  "texto": "A criatura controla as raízes das árvores próximas e realiza 1 Ataque Desarmado contra um alvo em até 15m, causando 2 Ferimentos numa Defesa Ineficaz. O alvo também fica envolvido pelas raízes, e enquanto estiver envolvido dessa forma não consegue se movimentar. A criatura envolvida pode tentar se livrar das plantas como sua ação de Interagir com o Ambiente, mediante sucesso num Teste Contestado Corpo-Corpo contra essa criatura."
+ },
+ {
+  "nome": "Explosão Elemental (Ataque)",
+  "ataque": true,
+  "texto": "A criatura causa uma explosão de energia elemental numa área de 5m ao seu redor. Qualquer criatura pega na explosão, realiza um teste de Corpo Dificuldade 13 e sofre 3 Ferimentos numa Defesa Ineficaz. A natureza da explosão elemental pode ser ígneo, gélida, ácida, elétrica ou venenosa."
+ }
+]

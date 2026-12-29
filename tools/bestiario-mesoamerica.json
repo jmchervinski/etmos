@@ -1,0 +1,1600 @@
+[
+ {
+  "nome": "Ccoa (K’owa)",
+  "ameaca": "Baixa",
+  "mitologia": [
+   "Ccoa, também escrito como K’owa, é um ser da mitologia Quechua (Inca). Um espírito climático descrito como um felino mais comprido que um gato de estimação, de pelos cinzas e listras pretas. Possui olhos fosforescentes dos quais escorrem fragmentos de granizo.",
+   "Algumas histórias relatam que este também pode adotar a aparência de um Touro com características felinas e olhos vermelho-sangue. Ccoas são dotados de grande poder climático, podendo conjurar terríveis tempestades torrenciais. É dito que muitos fazem oferendas para Ccoas, como vinho, incenso e minérios raros, com a finalidade de agradá-lo e impedir a vinda de mais chuvas. Porém, caso não fique  satisfeito com o ofertado, ficará irritado e frustrado, tornando-se violento."
+  ],
+  "emEtmos": [
+   "Os Ccoas, para a infelicidade de muitos Oradores adoradores de felinos, são individualistas e caprichosos. Vivem em constante viagem, indo aonde o vento sopra, acompanhando as nuvens ou, até mesmo, sendo a própria nuvem.",
+   "Ccoas adoram ser paparicados, recebendo mimos e oferendas de moradores do mundo Fantástico. Muitos fazem apenas por apreciarem a aparência felina, porém, Buscadores não aconselham a prática, dada a possibilidade da oferenda não agradar o Ccoa, resultando em ataques físicos ou até maldições.",
+   "Estudiosos afirmam que Ccoas são um com a tempestade, em um sentido muito além de ganho de poder, referenciando a natureza sintonizada da criatura com o fenômeno. Acredita-se que afastar um Ccoa de uma tempestade por muito tempo causaria sintomas similares aos de anemia, sendo assim seu habitat favorito pontos de grandes altitudes e alta precipitação."
+  ],
+  "relatos": [
+   "“Minha história é sobre o gatinho fofo… Era uma vez um gatinho fofo, ele vinha nos visitar todos os dias na minha casa, e sempre parecia com fome. Mamãe quase nunca estava em casa, e o papai trabalhava fora, então era minha responsabilidade cuidar do gatinho. Todos os dias eu pegava um pouco da minha comida e dava pra ele comer. Quando ele ficava cheio, deitava de barriga pra cima e eu ficava fazendo carinho nele a tarde toda.",
+   "E foi indo assim, dia após dia, de vez em quando eu conseguia dar um pouco de leite, outras vezes, dava a comida que minha mãe fazia antes de sair. Mas um dia ele demorou para aparecer, eu estava com muita fome e acabei comendo tudo. Quando eu terminei, o gatinho apareceu, com aqueles olhos grandes e manhosos, eu saí para fazer carinho nele e pedir desculpas, disse que não tinha nada para dar pra ele. Ele parecia até ter me entendido e saiu bravo.",
+   "No outro dia, tinha deixado separado muita comida, como pedido de desculpas, mas uma tempestade enorme atingiu a minha casa! Ventos e raios levaram a nossa casa inteira. Depois disso, viemos para a cidade, morar junto da minha avó. Eu ainda penso no gatinho, espero que ele esteja bem e que a tempestade não tenha levado ele também, porque desde aquele dia, parece que chove e venta quase sempre onde eu estou…”",
+   "- Felicia, 7 anos, aluna recém chegada à escola preparatória mágica."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "O Ccoa soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Caprichoso",
+    "texto": [
+     "Ccoas são criaturas curiosas e interesseiras. É possível acalmar, ou ganhar a confiança de um Ccoa ao fazer-lhe uma oferenda de vinhos raros, gemas e minérios preciosos, ou incensos de plantas incomuns. Mas eles também podem ser enfurecidos caso a oferenda não tenha um nível alto de qualidade (Isso é um fator narrativo que o Narrador tem liberdade para definir)."
+    ]
+   },
+   {
+    "nome": "Poder Climático",
+    "texto": [
+     "Durante tempestades, o Ccoa possui +6 de Limite de Ferimentos, +4 em Limite de Estresse e todos os Ferimentos que ele causa aumentam em +1. Além de poder voar livremente pelos céus nessas horas."
+    ]
+   },
+   {
+    "nome": "(*)Metamorfia Climática",
+    "texto": [
+     "O Ccoa pode se transformar em uma nuvem, como opção à Interagir com o Ambiente. Enquanto estiver transformado assim, sua Movimentação aumenta em +12m, e ele não sofre Ferimentos de fontes físicas como cortes e golpes, mas se fosse sofrer Ferimentos, aumente-os em +2. Sua transformação dura até o começo do seu próximo turno, e ele não pode se destransformar se estiver dentro de um espaço que não comporte seu tamanho."
+    ]
+   },
+   {
+    "nome": "Imunidade Elétrica",
+    "texto": [
+     "O Ccoa não sofre Ferimentos ou efeitos negativos que sejam causados por eletricidade ou derivados."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Golpe de Garras",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 2m. Causa 2 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "Explosão de Granizo",
+    "texto": [
+     "Acumula 2 de Estresse para condensar a água no ar à sua frente até formar uma esfera de gelo, e a arremessa contra 1 alvo em até 20m. Causa 3 Ferimentos numa Defesa Ineficaz. Utiliza o Atributo Alma, ao invés de Corpo, em rolagens de ataque com essa Aptidão."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Deus de Tempestades",
+    "texto": [
+     "O Ccoa consegue invocar tempestades à sua bel vontade, e enquanto estiver num ambiente com uma, recupera 1 Ferimento e 1 ponto de Estresse no começo de cada um de seus turnos."
+    ]
+   },
+   {
+    "nome": "Rogar Maldição",
+    "texto": [
+     "O Ccoa consegue impor uma forte maldição de ganância em um ser que tenha feito-lhe uma oferenda ruim, ou lhe causado Ferimentos, utilizando sua ação. A criatura alvo deve realizar um Teste de Alma Dificuldade 14 para evitar ser afetada. A criatura amaldiaçoada torna-se obcecada por materiais de valor monetário como jóias, gemas preciosas, tecidos caros, minérios raros, qualquer coisa de alto valor na sociedade em que vive; e se recusa a abrir mão de objetos de valor que possua. A maldição apenas pode ser removida por um Ccoa (o mesmo ou não) com essa mesma Aptidão, ou com uma magia de Complexidade Milagre com a Intenção de removê-la."
+    ]
+   },
+   {
+    "nome": "(*)Grito Trovão (Ataque)",
+    "texto": [
+     "Se estiver num ambiente com uma tempestade, como opção à Interagir com Ambiente, o Ccoa pode acumular 2 de Estresse e forçar um relâmpago a acertar uma área à sua escolha, causando uma explosão elétrica de 2m de raio ao redor de onde o relâmpago acertou. Criaturas pegas na explosão sofrem 3 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "(*)Criador de Tornados (Ataque)",
+    "texto": [
+     "Quando estiver em um ambiente com uma tempestade, Ccoa pode criar tornados. A cada turno, o Ccoa pode acumular 2 de Estresse para gerar um acúmulo de ‘Tornado”, até um máximo de 5. Outras criaturas presentes na cena devem realizar um Teste de Corpo, Dificuldade 9. Caso falhem, são puxados para dentro do tornado e sofrem 1 Ferimento para cada acúmulo de “Tornado”. Criaturas podem usar sua  Interação com o Ambiente para tentar refazer o Teste para escaparem do tornado. A dificuldade aumenta em +2 para cada Acúmulo de ‘Tornado’.",
+     "Ao final do seu turno, se o Ccoa não utilizou essa Aptidão, reduza em 1 o acúmulo ‘Tornado”. Essa Aptidão pode ser utilizada como opção à Interação com Ambiente."
+    ]
+   }
+  ],
+  "arquetipos": "Cauteloso",
+  "ferimentos": 6,
+  "estresse": 9,
+  "complexidade": "Complexa",
+  "movimentacao": "12m",
+  "comunicacao": true,
+  "corpo": 2,
+  "mente": 4,
+  "alma": 5
+ },
+ {
+  "nome": "Chupa Cabra",
+  "ameaca": "Baixa",
+  "mitologia": [
+   "O Chupa Cabra é uma lenda urbana que iniciou-se em Porto Rico no final do Século 20. A natureza da criatura passou por diversas versões ao longo dos anos e culturas e hoje habita o folclore coletivo de diversos países da américa latina, sendo representado em diversas obras audiovisuais. No entanto, o fator que unifica todas as representações é justamente o que o nome da criatura indica: um ser sanguinário que ataca gado.",
+   "Muitas vezes o Chupa Cabra é representado como um animal lupino, sem pelos, magro e voraz; em outras é tido como um grande réptil de membros alongados e repleto de espinhos dorsais."
+  ],
+  "emEtmos": [
+   "O nome mais apropriado para essa criatura seria “Prole Maldita” por se tratarem de criaturas que surgiram da doença espalhada por Huay Chivo, como subproduto da sua maldição imposta por Kisim.",
+   "Chupas Cabras podem ter várias formas, sendo verdadeiras aberrações, variando entre criaturas quadrúpede, bípedes, e até mesmo com números ímpares de membros apêndices. Possuem espinhos que utilizam para atacar, mas preferem trabalhar em bandos, caçando presas vulneráveis e espalhando sua doença, contaminando ninhos inteiros de outras espécies e utilizando a energia necrótica das carcaças para criar novos Chupas Cabras."
+  ],
+  "relatos": [
+   "22 de Agosto - Apareceu um homem estranho esses dias aqui na vila. Ele andava de um jeito meio quebrado, não parecia normal, e eu juro que vi os olhos dele mudarem de uma hora pra outra, mas pode ter sido só impressão. O pessoal aqui é muito gente boa, sabe? A gente sempre tenta receber todo mundo igual e sempre bem. Ele parecia mal, tava bem machucado, fedia bastante e não falava muito de si. Demos comida e água pro cara, alguns até ofereceram o celeiro pra ele dormir e se recuperar. Ele tinha um nome estranho que eu não entendi direito, mas todo mundo passou a chamar ele de Chivo.",
+   "28 de Agosto- O Chivo melhorou bastante, mas eu ainda acho que tem alguma coisa estranha nele. O pessoal acha que eu to exagerando, mas sei lá, tem coisa estranha nisso aí. Eu vi ele conversando com alguns vizinhos que também tavam desconfiados e tenho certeza que nunca ouvi o idioma que ele tava falando, e depois disso, pronto… Meus vizinhos nunca mais duvidaram do cara.",
+   "4 de Setembro- Eu acordei no meio da madrugada. Meus cachorros tavam latindo e rosnando que nem louco, os cavalos tavam tudo agitados e até as vacas mugiam pra caramba. A cachorrada me levou pros celeiros onde eu encontrei um cabritinho filhote morto. O bichinho tava dilacerado… As outras cabras tavam assustadas e claramente tinha sinal de briga ali dentro, como se os bichos tivessem atacado seja lá o que matou o filhote. Tinha um rastro de sangue no chão também, mas ele subia pelas paredes do celeiro e saía pela janela de cima!",
+   "5 de Setembro- Aconteceu de novo nessa madrugada. Mas que porra é essa? Assim que eu ouvi os barulhos, já peguei meu rifle e saí correndo. Vi uma movimentação estranha no escuro e dei uns tiro de aviso. Teve alguma coisa que saiu correndo do celeiro. Eu não consegui ver direito, tava escuro, mas era grande. Maior que um cachorro e não parecia nenhum animal que eu já tinha visto antes.",
+   "8 de Setembro- Eu perguntei pro pessoal da vila se eles tavam tendo problema também com algum animal atacando o gado e entrando no celeiro durante a madrugada. Vários tavam tendo o mesmo problema, mas eles disseram que quem resolveu o problema deles foi o Chivo e sugeriram que eu falasse com ele. Mas eu não sou bobo nem nada. Esse cara estranho aí e as palavras bizarra dele, eu que não me meto…",
+   "10 de Setembro- Eu coloquei armadilhas por todo o terreno, mas nada deu certo. Já liguei também pra polícia e pra guarda florestal, mas essas coisas sempre demoram pra gente ter retorno. Mas porra! A gente aqui se ferrando e nunca tem resposta, depois reclamam quando a gente faz o que precisa. Meus animais tão com medo, eu também tô. Minha plantação tá tudo morrendo, tem um cheiro horrível pra tudo quanto é lado. E o pior? Ninguém na vila parece se importar! Eu fui ver as fazendas deles também, pra ver o que o tal do Chivo tinha feito e… Tava pior que a minha… O cheiro era ainda pior, tinha sangue pra tudo quanto é lado, e umas tocas estranhas no chão. Um calafrio correu a espinha, e eu agradeci a Deus por ser de manhã. Não tem condição, tudo começou a acontecer quando esse merda chegou, eu vou é tirar satisfação com ele!",
+   "Relatório de Valéria ‘la Calavera’ Torres, Buscadora em cargo da caça por Huay Chivo - O maldito escapou do nosso último confronto e demoramos pra localizar seu novo corpo. Quando achamos era tarde demais. Ele enfeitiçou alguns dos moradores locais para garantir que não seria perturbado, enquanto isso espalhava a Doença do Bode e contaminava os animais e pessoas. Não demorou até a vila inteira ser infestada pelas Proles Malditas, ou Chupa Cabras — como ficaram conhecidas no Mundano —, e totalmente tomada. Não se engane, pode parecer que Huay Chivo gastou aquele tempo todo criando um novo ninho apenas para se recuperar, ou por crueldade, mas ele é mais inteligente que isso. Foi um risco calculado. Ele sabia que quando o rastreássemos e chegássemos aqui precisaríamos lidar com o contágio da sua Prole Maldita, e isso daria tempo pra ele fugir com mais calma e se esconder novamente. Agora estamos aqui, lidando com ninhos e mais ninhos de Chupas Cabras enquanto Huay Chivo se esconde de novo… Pendejo de mierda!"
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "O Chupa Cabra soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Vampirismo",
+    "texto": [
+     "Essa criatura se alimenta de sangue. Sempre que o Chupa Cabra se alimentar dessa forma, recupera 1 Ferimento e 1 de Estresse, até um máximo de 7 Ferimentos e 7 de Estresse por dia."
+    ]
+   },
+   {
+    "nome": "Ninho Contaminado",
+    "texto": [
+     "O Chupa Cabra não consegue estabelecer ninhos por conta própria. Para fazê-lo, ele contamina o ninho de outras criaturas (ou local de habitação no caso de criaturas Mundanas), eventualmente roubando-o para si. O Chupa Cabra rouba o ninho da criatura após se alimentar do seu sangue por 7 noites seguidas. Enquanto estiver em seu ninho contaminado, ele trata qualquer descanso como Completo, e tem um bônus de +2 em qualquer Teste. Seu ninho é também considerado um Santuário Rank 2."
+    ]
+   },
+   {
+    "nome": "Proliferação de Carcaça",
+    "texto": [
+     "Sempre que uma criatura de tamanho igual ou menor que o Chupa Cabra morrer em seu Ninho Contaminado, role 2d6. Num resultado de 10 ou mais, um novo Chupa Cabra nasce da carcaça no próximo pôr do sol."
+    ]
+   },
+   {
+    "nome": "Corpo de Contágio",
+    "texto": [
+     "O Chupa Cabra carrega consigo um perigoso patógeno. Sempre que sofrer Ferimentos devido um ataque desarmado (ou uma criatura entrar em contato com sua pele), ele pode forçar a criatura a realizar um Teste de Corpo Dificuldade 8. Se falhar, a criatura adquire 1 carga da “Doença do Bode”."
+    ]
+   },
+   {
+    "nome": "Doença do Bode",
+    "texto": [
+     "Essa é uma enfermidade mágica que apenas pode ser removida através de magias que tenham essa Intenção (independente da Complexidade da magia, apenas 1 carga é removida por magia feita). Ela se agrava através do acúmulo de cargas da “Doença do Bode”, da seguinte forma:",
+     "1 carga: A criatura sofre de uma febre debilitante. Em seu turno ela deve escolher entre se Movimentar, Agir ou Interagir com o Ambiente para executar apenas um.",
+     "2 cargas: Escaras, feridas, pústulas e todo tipo de machucados consomem o corpo da vítima. Ao final de cada rodada de combate (ou a cada hora), a criatura sofre 1 Ferimento.",
+     "3 cargas: A criatura morre no próximo pôr, ou nascer, do sol (o que acontecer primeiro)."
+    ]
+   },
+   {
+    "nome": "Furtividade Noturna",
+    "texto": [
+     "O Chupa Cabra soma +4 em Testes para passar despercebido durante a noite."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "(*)Golpe de Garras",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 1m. Causa 2 Ferimentos numa Defesa Ineficaz. Pode ser realizado como Interação com Ambiente se tiver realizado esse mesmo ataque como Ação nesse turno."
+    ]
+   },
+   {
+    "nome": "Mordida",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 1m. Causa 3 Ferimentos numa Defesa Ineficaz e se alimenta do sangue da criatura."
+    ]
+   },
+   {
+    "nome": "Lançar Espinhos",
+    "texto": [
+     "Realiza um ataque à distância contra 1 alvo em até 5m. Causa 2 Ferimentos numa Defesa Ineficaz."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Bando",
+    "texto": [
+     "O Chupa Cabra é considerado “Em Bando” se estiver a até 100m de pelo menos outros 4 Chupa Cabra. Enquanto estiver “Em Bando” todo Ferimento que ele causaria aumenta em 1, e ele ganha +2 de bônus em todos os seus Testes."
+    ]
+   },
+   {
+    "nome": "Amaldiçoado",
+    "texto": [
+     "Esse Chupa Cabra surgiu devido a maldição de Huay Chivo (ver ficha). Ele obedece todos os comandos do seu criador e pode estabelecer um ninho sem contaminá-lo primeiro; em uma área isolada, sem luz do sol de no máximo 10m²."
+    ]
+   },
+   {
+    "nome": "Inteligente",
+    "texto": [
+     "O Chupa Cabra consegue se comunicar de forma rudimentar. Aumente em +2 sua Mente, e sua Complexidade Máxima para Díficil."
+    ]
+   },
+   {
+    "nome": "Emboscada",
+    "texto": [
+     "Se o Chupa Cabra causar Ferimentos a uma criatura que não esteja ciente da sua presença, aumente-os em +1."
+    ]
+   }
+  ],
+  "arquetipos": "Predador, Ardiloso, Furtivo",
+  "ferimentos": 7,
+  "estresse": 6,
+  "complexidade": "Regular",
+  "movimentacao": "12m",
+  "comunicacao": false,
+  "corpo": 3,
+  "mente": 1,
+  "alma": 2
+ },
+ {
+  "nome": "Cueyatl",
+  "ameaca": "Baixa",
+  "mitologia": [
+   "Na cultura asteca, Cueyatl significa “sapo” ou “rã”, e esses animais eram tidos como sagrados e simbólicos em toda a Mesoamérica. Astecas associavam o coaxar dos sapos como anúncio da chuva, e assim enviados do Deus Tlaloc. Haviam festivais ligados à água e sapos faziam parte integral dessas cerimônias.",
+   "Dada a pluralidade de culturas Mesoamericanas, Cuayatls foram representados de diversas formas, sendo difícil — ou impossível — associar a única história e cultura."
+  ],
+  "emEtmos": [
+   "Cueyatl são criaturas fantásticas que assemelham-se a sapos. Vivem em sociedades matriarcais, com certo grau de organização social. Alguns conseguem se comunicar e aprenderam a utilizar a Etmos. No entanto, várias tribos de Cueyatls são agressivas, territorialistas e perigosas.",
+   "Possuem grande afinidade com a chuva, precisando dela para se reproduzirem de modo asexual através dos poderes mágicos de uma matriarca. Cueyatls são exímios caçadores, trabalhando em conjunto para emboscar suas vítimas e utilizar de seu veneno natural para incapacitá-las. Não fazem distinções do que caçam, mas são inteligentes o suficiente para evitar seres perigosos que possam ameaçar a vida da tribo. Alguns Cueyatls também possuem a capacidade de sofrer mutações durante períodos de chuva intensa, o que os torna mais perigosos e instáveis."
+  ],
+  "relatos": [
+   "Cueyatls são criaturas inofensivas e de fácil entendimento! A maioria gosta de viver sozinhos e detestam chuvas e água em geral, o que não faz sentido quando você pára pra pensar no ambiente que eles vivem… Eles são engraçadinhos também. Quando chove alguns incham, e quase sempre dá pra ver novos Cueyatls surgindo do chão. Engraçado, né? Uns sapos que nascem do chão! hahahaha E depois falam que eu que sou louco, por gostar deles. Cara, cê já lambeu as costas de um Cueyatl? Porra, é incrível. Pensa na brisa de lamber sapos Mundanos, agora pensa num sapo Fantástico. A viagem é incrível. Quem, eu? Doidão agora? Não, pô, eu tô bonzão.",
+   "Um adorador de animais, de fato doidão, após ingerir veneno de Cueyatls."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "Cueyatl soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Pele Venenosa",
+    "texto": [
+     "O Cueyatl consegue administrar veneno através da sua pele. Seja quando alguém o toca, ou secretando a substância e a passando em suas armas. A primeira vez no turno em que uma criatura entrar em contato com o Veneno deve realizar um Teste de Corpo Dificuldade 8. Se falhar, sofre 2 Ferimentos e fica “Envenenada”. Enquanto estiver “Envenenada” dessa forma a criatura acumula 1 Ponto de Estresse sempre que realizar Testes, e apenas se livra desse veneno através de medicamentos ou magia. Uma criatura “Envenenada” não sofre novamente dos efeitos do veneno do Cueyatl, mas pode ser afetada novamente após se livrar do veneno."
+    ]
+   },
+   {
+    "nome": "Anfíbio",
+    "texto": [
+     "O Cueyatl consegue respirar debaixo d’água e nada na mesma velocidade que caminha."
+    ]
+   },
+   {
+    "nome": "(*)Camuflagem",
+    "texto": [
+     "O Cueyatl consegue se camuflar nos arredores como opção à Interação com o Ambiente. Enquanto estiver camuflado dessa forma a Dificuldade de Testes para percebê-lo através da visão é 12. O Cueyatl quebra a camuflagem ao se Movimentar, Agir ou Interagir com o Ambiente (que não seja para se camuflar)."
+    ]
+   },
+   {
+    "nome": "Emboscada",
+    "texto": [
+     "Se o Cueyatl causar Ferimentos a uma criatura que não esteja ciente da sua presença, aumente-os em +1."
+    ]
+   },
+   {
+    "nome": "Força em Números",
+    "texto": [
+     "Os Cueyatl trabalham melhor em grupo. O Cueyatl é considerado “Em Bando” se houver 3 ou mais Cueyatls a mais do que o número de adversários na cena. (Exemplo: se houver 1 adversário e 4 ou mais Cueyatl, eles estarão “Em Bando”; o mesmo acontece se não houver nenhum adversário e 3 ou mais Cueyatl). Enquanto estiver “Em Bando” o Cueyatl recebe um bônus de +3 em qualquer Teste que faça."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "(*)Ataque de Lança",
+    "texto": [
+     "Realiza um ataque com arma branca contra 1 alvo em até 3m. Causa 2 Ferimentos numa Defesa Ineficaz. Adicionalmente Cueyatl pode usar sua Interação com o Ambiente para secretar o veneno sobre sua lança, fazendo com que, até o final da Cena, sempre que ela causar Ferimentos também administra o veneno."
+    ]
+   },
+   {
+    "nome": "Pancada",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 1m. Causa 1 Ferimento numa Defesa Ineficaz. Se causar Ferimentos, administra o veneno do Cueyatl."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "(*)Matriarca da Chuva",
+    "texto": [
+     "A Matriarca da Chuva é um Cueyatl especial capaz de imbuir sua energia mágica em poças de água criadas pela chuva para fazer novos Cueyatls nascerem. Novos Cueyatls surgem após 1 dia depois que a chuva se encerra. Mas a Matriarca pode acelerar esse processo com sua Interação com o Ambiente ao acumular 2 Pontos de Estresse para cada Cueyatl que ela queira fazer nascer. Nesse caso os Cueyatls novos surgem no final da rodada, sem nenhuma Aptidão Variante."
+    ]
+   },
+   {
+    "nome": "Bruto",
+    "texto": [
+     "O Cueyal sofre 1 Ferimento a menos de qualquer fonte."
+    ]
+   },
+   {
+    "nome": "Veneno Incapacitante",
+    "texto": [
+     "A Aptidão “Veneno” do Cueyatl torna-se mais forte. A Dificuldade no Teste de Corpo aumenta para 10, e se a criatura afetada falhar no Teste, em seu turno ela não pode se Movimentar, Agir e Interagir com o Ambiente, precisando escolher apenas uma dessas opções para realizar."
+    ]
+   },
+   {
+    "nome": "Potente",
+    "texto": [
+     "Aumenta em +2 Corpo, Mente e Alma do Cueyatl. Ele também passa a causar +1 Ferimento sempre que fosse causar Ferimentos (mas não aumenta seu Limite de Estresse e Ferimentos). Isso acumula-se com a Variante “Poder na Chuva”."
+    ]
+   },
+   {
+    "nome": "Mutações Anômalas",
+    "texto": [
+     "O Cueyatl pode sofrer mutações ao longo de sua vida ao ser exposto por chuva com grande quantidade de energia mágica (por conta de uma chuva no mundo Fantástico, ou uma chuva conjurada magicamente, por exemplo). A primeira vez no dia que o Cueyatl for exposto a chuva mágica role 2d6 e aplique a mutação apropriada de acordo com o valor total da rolagem:",
+     "2: Chama Chuva: O Cueyatl consegue Interagir com o Ambiente e acumular 5 Pontos de Estresse para convocar uma chuva mágica com duração de 1 hora.",
+     "3 a 6: Ossos Frágeis: O Cueyatl sofre 1 Ferimento extra de quaisquer fontes.",
+     "7 a 9: Múltiplos Membros: O Cueyatl pode realizar ações de ataque como opção à Interação com o Ambiente.",
+     "10+: Instável: Ao sofrer 2 ou mais Ferimentos, o Cueyatl realiza um Teste de Corpo Dificuldade 8. Se falhar, ele explode causando 3 Ferimentos em todas as criaturas em até 6m dele e é destruído. Ele também precisa realizar o mesmo Teste para não explodir sempre que obtiver uma nova Mutação."
+    ]
+   },
+   {
+    "nome": "Poder na Chuva",
+    "texto": [
+     "Enquanto estiver numa Cena em que esteja chovendo, o Cueyatl recebe em +2 Corpo, Mente e Alma, e causa 1 Ferimento extra sempre que fosse causar Ferimentos (mas não aumenta seu Limite de Estresse e Ferimentos). Isso acumula-se com a Variante “Potente”."
+    ]
+   },
+   {
+    "nome": "Orador",
+    "texto": [
+     "O Cueyatl aprendeu a Etmos e consegue conjurar magias. Seu Grimório é composto por 2 Funções, 3 Objetos e 4 Características, além dos Complementos de uma Personagem de 1º nível. O Narrador define as Partículas em seu Grimório assim que o Cueyatl adquire essa Aptidão Variante."
+    ]
+   },
+   {
+    "nome": "Chuva Primordial",
+    "texto": [
+     "Enquanto este Cueyatl estiver presente num ambiente cuja um chuva ocorra, uma área de 100m ao redor dele é considerada como um Santuário Rank 3."
+    ]
+   },
+   {
+    "nome": "Zarabatana (Ataque)",
+    "texto": [
+     "Realiza um ataque com arma à distância contra 1 alvo em até 20m. Causa 1 Ferimento numa Defesa Ineficaz. Caso cause Ferimentos, administra o veneno do Cueyatl."
+    ]
+   }
+  ],
+  "arquetipos": "Bando, Furtivo, Ardiloso, Cauteloso",
+  "ferimentos": 5,
+  "estresse": 5,
+  "complexidade": "Regular",
+  "movimentacao": "12m",
+  "comunicacao": false,
+  "corpo": 1,
+  "mente": 1,
+  "alma": 1
+ },
+ {
+  "nome": "Obsessor (La Llorona)",
+  "ameaca": "Baixa",
+  "mitologia": [
+   "La Llorona,  “Mulher Chorona” em espanhol, é um espírito vingativo do folclore mexicano. Ela tem aparência de uma mulher lamentando-se com as mãos no rosto, chorando, muitas vezes com roupa de noiva.",
+   "Originalmente, é descrito que La Llorona chora ao longo de rios, sentindo a dor de ter sido abandonada pelo seu marido e, movida pela raiva cega, assassina seus filhos afogados. Ela atormenta pessoas próximas, perseguindo-as e as assombrando, sempre vagando em busca dos filhos. Com o tempo, o mito mudou e se adaptou aos novos tempos. Hoje faz parte do folclore moderno, onde tornou-se parte de uma categoria de espírito maligno, que em Etmos chama-se de Obsessor.",
+   "A força que moveu este mito a penetrar mais ainda no imaginário moderno são os vários filmes, como Invocação do Mal, Corrente do Mal e até, obviamente, A Maldição da Chorona, quem tem como seu principal antagonista espíritos Obsessores, que perseguem e atormentam os protagonistas, e em alguns casos, provocando suas mortes."
+  ],
+  "emEtmos": [
+   "Espíritos desencarnados são comuns no mundo Fantástico. Muitos perdem a consciência e se tornam apenas uma essência que vaga, se dissolve aos poucos e se mistura de volta com o universo, porém há aqueles que mantêm consciência.  Em situações raras, quando a pessoa em vida nutria sentimentos muito intensos acerca de locais, objetos ou pessoas, sua alma desencarnada conserva a energia apenas por força de vontade e apego à tal emoção, levando o sentimento ao extremo, tornando-se assim o que chamamos de Obsessor.",
+   "Esta obsessão apresenta-se de diversas formas, mas pode ser resumida a duas: Protetora, onde o espírito age em prol da proteção do foco de seu sentimento, como quando um pai ou mãe falece protegendo a prole, deixando pra trás apenas o sentimento potente de amor e proteção, e fazendo seu espírito continuar acompanhando e protegendo a pessoa, mesmo contra sua vontade; e Vingativa, quando o sentimento é negativo, como ódio ou amargura e todos os seus passos e ações são realizados em prol da destruição e miséria de seu foco.",
+   "A invisibilidade e intangibilidade natural de uma alma faz com que seja difícil detectar e lidar com espíritos. Muitos, inclusive, atormentam pessoas no Mundano, em locais abandonados, onde formam-se Santuários Espontâneos. Obsessores, no entanto, podem ser ainda mais complicados de se lidar, pois conseguem habitar o Mundano se estiverem próximos de seus focos de obsessão, e permanecer irrastreáveis até tomarem ação."
+  ],
+  "relatos": [
+   "Seguindo a tendência de uma rede social, um casal de amigos decide tirar fotos e gravar vídeos em um local abandonado. Para a infelicidade deles, escolheram a pior casa possível para o ato. Uma mansão caindo aos pedaços no meio de uma estrada de terra.",
+   "Eles se preparam com lanternas e capacetes com encaixe de celulares, montam em suas bicicletas e vão à mansão, na calada da noite. Já na chegada, dava-se para sentir o clima pesado, e uma escuridão tão densa que faria até a pessoa mais cética tremer na base. Aos poucos avançam, com  olhos esbugalhados ao ouvirem sussurros que misteriosamente os guiam até um colar de pingente de relicário com uma antiga foto de casal.",
+   "O menino, querendo impressionar a amiga, lhe oferece o colar, que aceita envergonhada. Porém, ao colocá-lo, os sussurros da velha mansão inundam o ambiente. Gritos de um tempo passado e sentimentos de uma mente adoecida, reverberam como ecos da morte vivida e da vida perdida. No final do corredor, uma figura fantasmagórica corre na direção do pingente. De corredor em corredor, de passo em passo, suspiro em suspiro ambos fogem da mansão. Exaustos, perguntam-se o que era aquilo que viram, e se seria um fantasma de verdade.",
+   "Ambos decidem ser melhor fingir que nada aconteceu e voltar a suas vidas, porém a menina não consegue. Há algo nela. Algo obsessivo, perturbado e vicioso, que acompanha o colar presenteado onde quer que ele o vá."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Espiritual",
+    "texto": [
+     "O Obsessor soma seu Atributo Alma em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Movimento Incorpóreo",
+    "texto": [
+     "O Obsessor pode se movimentar livremente pelo ar e através de qualquer matéria sólida não mágica. Objetos não mágicos não conseguem tocar-lhe nem causar Ferimentos."
+    ]
+   },
+   {
+    "nome": "Obsessão",
+    "texto": [
+     "O Obsessor é um espírito desencarnado que manteve-se consciente através de um potente sentimento negativo atrelado a algo ou alguém, chamado de Foco de Obsessão. O Narrador tem liberdade para definir qual o “Foco” dessa criatura, mas se sua fonte for destruída, encerrada ou terminada de algum modo, então o Obsessor muda de “Foco” ou, ao longo de 24 horas, perde sua energia espiritual e se desintegra. O Foco de Obsessão não pode ser alterado magicamente."
+    ]
+   },
+   {
+    "nome": "Alvo do Foco",
+    "texto": [
+     "Testes do Obsessor que envolvam interagir com seu Foco de Obsessão recebem +5 de bônus."
+    ]
+   },
+   {
+    "nome": "(*)Obsessão duradoura",
+    "texto": [
+     "Esta criatura pode acumular 2 pontos de Estresse e se teletransportar para um local adjacente não ocupado do seu “Foco”. Essa Aptidão pode ser utilizada mesmo se o ‘Foco’ estiver no Mundano (o Obsessor ainda está sob as regras de Santuários e Totens). Pode ser utilizado como opção a Interação com o Ambiente."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Rajada Espiritual",
+    "texto": [
+     "Realiza um ataque mágico à distância contra 1 alvo em até 20m. Causa 3 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "Incitar",
+    "texto": [
+     "A criatura incita uma enxurrada de pensamentos intrusivos e contraditórios na mente de outra criatura que ela possa ver. O alvo deve realizar um Teste de Mente Dificuldade 11. Numa falha a criatura acumula 2 Pontos de Estresse e não pode Interagir com o Ambiente até o final do seu próximo turno. Em um sucesso o alvo acumula apenas 1 Ponto de Estresse e não sofre demais efeitos. Se a criatura afetada estiver incapacitada ou dormindo, ela falha automaticamente no Teste. Essa Aptidão pode ser feita como opção à Interação com Ambiente."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Vingativo",
+    "texto": [
+     "O Obsessor tem um forte sentimento de vingança contra seu Foco, procurando destruí-lo a qualquer custo, mesmo que isso signifique seu próprio fim. Enquanto o Foco de Obsessão não for destruído, essa criatura recupera todos os seus Ferimentos e todo seu Estresse ao pôr do sol. Mesmo se tiver sido destruída, ela se reconstitui no local que foi destruído."
+    ]
+   },
+   {
+    "nome": "Protetor",
+    "texto": [
+     "O Obsessor tem um forte ímpeto de proteger seu Foco, defendo-o de modo paranoico a todo custo; mesmo que signifique privá-lo de interação social, machucar pessoas que o fazem mal mesmo sem querer, ou mantê-lo cativo. Quando o Foco de Obsessão sofrer Ferimentos, ou acumular o Estresse, o Obsessor pode estender sua proteção a criatura protegida, para reduzir a 0 os Ferimentos ou Estresse sofridos. Ele só o pode fazer se estiver a até 30m do Foco e, se o fizer, sofre 1 Ferimento e acumula 1 Ponto de Estresse."
+    ]
+   },
+   {
+    "nome": "Fixação",
+    "texto": [
+     "Uma área de 5m ao redor do Foco de Obsessão é considerada como um Santuário Rank 1, mas apenas o Obsessor se beneficia de seus efeitos."
+    ]
+   }
+  ],
+  "arquetipos": "Cauteloso, Furtivo, Impetuoso",
+  "ferimentos": 4,
+  "estresse": 8,
+  "complexidade": "Difícil",
+  "movimentacao": "10m",
+  "comunicacao": true,
+  "corpo": 0,
+  "mente": 2,
+  "alma": 4
+ },
+ {
+  "nome": "Ahuizotl",
+  "ameaca": "Mediana",
+  "mitologia": [
+   "O Ahuizotl vem da mitologia asteca, cujo nome significa “Espinhoso d’água”. Lembra um cão de médio porte com orelhas pontudas, corpo liso e escuro por conta do pêlo sempre molhado e uma cauda que termina em forma de mão humana. Algumas fontes também dizem que o Ahuizotl possui patas de macaco.",
+   "O Ahuizotl é uma criatura antropofágica, ou seja, que se alimenta de seres humanos. As lendas contam ser capaz de mimicar a voz humana e atrair pessoas para rios e lagos, onde usa sua cauda em forma de mão humana para fingir ser uma pessoa se afogando, e quando a vítima se aproxima, puxa a pessoa para a água e a afoga.",
+   "Vítimas afogadas pelo Ahuizotl reaparecem boiando na superfície exatamente após 3 dias de seu desaparecimento, com os olhos, orelhas, dentes e unhas devorados. Seus corpos então devem ser tocados e manejados apenas por um sacerdote do Deus Tlaloc (Deus da Chuva), que abençoa a alma do falecido para que possa ir ao pós-vida.",
+   "Em outras origens o Ahuizotl na verdade seria um protetor da vida marítima nos rios e lagos; em outras, é um enviado de Tlaloc para coletar almas de mortais por quais a criatura se afeiçoasse."
+  ],
+  "emEtmos": [
+   "Os Ahuizotl são criaturas predatórias e territorialistas, fazendo seus ninhos em lagos e rios. Uma comunidade que se estabeleça próximo de um rio com um ninho de Ahuizotl será costumeiramente aflita pela criatura.",
+   "Sua forma física é como descrita na mitologia mundana, mas a criatura mais se assemelha a um lobo em seu porte físico e tamanho. Possui as capacidades de mimicar sons, que usa para atrair e confundir suas vítimas, mas que em algumas situações até o permite conjurar magias que já ouviu antes."
+  ],
+  "relatos": [
+   "“Ói, se ocê quisé acredtá nas história do tio do amigo meu primo do meu vizinho, um dia ele disse qui viu esse tar de Ahui aí. Ele disse que um dia orviu a esposa dele gritanu. Disse que escutô ela com crareza, qui era a voz dela. A moça tinha idu na lojinha, sabe? E o caminhu era perto do rio. Aí, segundo o Seu Tomás, eli foi correnu e viu só a mão da muié dele pra fora d’água. Eli diz que correu mai qui quanu pego na mão da muié, ela puxo ele pa dentru d’água com tudo.  Eli deu sorte que tinha otrus da vila ali perto, sabe? Qui puxaru ele de vorta. Mai o homi tava cheio de corte, uns machucado bem feio… E a muié de Seu Tomás tava di boa, tiranu um cochilo na rede. Segundo os homi que tiraru Seu Tomás de dentro d’água, falaru que viru um bichu tipu um cachorro moiado, mai grande, e com uma mão no lugar na ponta da carda.”"
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "O Ahuizotl soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Ninho",
+    "texto": [
+     "O Ahuizotl pode estabelecer seu ninho em um local de até 1Km² na ribanceira de um corpo d’água. Enquanto estiver em seu ninho, ele trata qualquer descanso como Completo, e tem um bônus de +1 em qualquer Teste."
+    ]
+   },
+   {
+    "nome": "Mão Extra",
+    "texto": [
+     "O Ahuizotl possui uma mão humanoide no final de sua cauda, que pode usar para interagir com objetos."
+    ]
+   },
+   {
+    "nome": "Ventriloquismo",
+    "texto": [
+     "O Ahuizotl consegue imitar perfeitamente sons que já tenha ouvido antes, e projetar sua voz em um local em até 50m próximo dele."
+    ]
+   },
+   {
+    "nome": "Anfíbio",
+    "texto": [
+     "O Ahuizotl consegue respirar debaixo d’água e nada na mesma velocidade que caminha."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Garras (Ataque)",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 2m. Causa 2 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "(*)Pancada Leve (Ataque)",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 2m. Causa 1 Ferimento numa Defesa Ineficaz. Pode ser feito com sua Cauda, como opção à Interagir com o Ambiente."
+    ]
+   },
+   {
+    "nome": "(*)Confundir (Ataque)",
+    "texto": [
+     "O Ahuizotl projeta sua voz direto nos ouvidos de um alvo que ele possa ver em até 50m. A criatura afetada ouve sua própria voz como se fosse seus pensamentos, realizando um Teste de Mente Dificuldade 10. Numa Falha a criatura sofre 2 de Estresse. Pode ser feito como opção à Interagir com o Ambiente."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Mímica Conjurativa",
+    "texto": [
+     "Ao ouvir uma magia sendo conjurada, o Ahuizotl pode guardá-la em sua memória. O Ahuizotl pode conjurar a mesma magia que guardou em sua memória, contanto que possua Atributo Mente suficiente para tal, e apenas com a mesma Intenção. O Ahuizotl pode ter apenas 3 frases mágicas guardadas dessa forma, e para guardar uma nova deve esquecer de uma anterior."
+    ]
+   }
+  ],
+  "arquetipos": "Ardiloso, Predador",
+  "ferimentos": 8,
+  "estresse": 8,
+  "complexidade": "Difícil",
+  "movimentacao": "15m",
+  "comunicacao": false,
+  "corpo": 4,
+  "mente": 2,
+  "alma": 4
+ },
+ {
+  "nome": "Camahueto",
+  "ameaca": "Mediana",
+  "mitologia": [
+   "Camahueto é uma criatura lendária da mitologia Chiloé (sul do Chile). Descrito por uma mistura de touro e peixe com um grande chifre em sua testa, assemelhando-se a um unicórnio imenso e robusto, ou aos narvais.",
+   "Um Camahueto tem o início da sua vida em terra, passando cerca de 2 décadas até o momento que migra para água, período que deixa um rastro de morte e destruição. É dito que um Xamã experiente (Machi) é capaz de acalmá-lo e guiá-lo até a água, sendo essencial para evitar danos. Em adendo, esses Xamãs também são capazes de arrancar o chifre do Camahueto durante uma lua cheia, transformando-o em um dócil bezerro. Este chifre, que é conhecido por suas capacidades curativas, mas pode causar dependência, convulsões e até insanidade conforme o abuso de suas propriedades mágicas."
+  ],
+  "emEtmos": [
+   "Camahuetos são uma linhagem de criaturas Fantásticas cujo poder advém das tempestades, que podem surgir e sumir como simples consequências de uma alteração repentina de seu humor.",
+   "Uma crença comum em regiões rurais do Fantástico é a de que o avistamento de um Camahueto é sinal de má sorte, e, um sem chifre, pior ainda. Como tempestades acompanham esta criatura por onde quer que vá, a presença de um Camahueto ameaça a perda de todo o trabalho.",
+   "Camahuetos reproduzem-se ao enterrar o chifre na terra molhada durante uma tempestade; ao longo de todo o período de incubação, a região em volta conserva uma tempestade torrencial."
+  ],
+  "relatos": [
+   "Um senhor, idoso e cansado, encara a janela com ar preocupado. Ele respira fundo, ajeita o jornal na mesa e impõe sua vontade ao Mundo: “Ilimu Mul”. Então uma voz se projeta das folhas do jornal:  “E com notícias mais recentes, uma forte tempestade continua se formando na região litoral. Autoridades locais afirmam ser consequência da movimentação incomum de Camahuetos. Desde as últimas semanas, vários reúnem-se em manadas e se movem na mesma direção. Biólogos afirmam que a situação é preocupante. Quanto maior o rebanho de Camahuetos, maior será a tempestade causada por eles, se nada for feito, dentro de uma semana, a tempestade poderá ser sentida até no Mundano…” O senhor fecha o jornal, coloca uma mochila nas costas e encara novamente a janela, ou melhor, através dela. Um aglomerado de nuvens negras, tomadas por raios imperiosos aproxima-se. Trovões e relâmpagos tomam os céus conquistando o horizonte, conforme o tremor da manada sentia-se à distância."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "O Camahueto soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Anfíbio",
+    "texto": [
+     "O Camahueto consegue respirar debaixo d’água e nada na mesma velocidade que caminha"
+    ]
+   },
+   {
+    "nome": "Proliferação",
+    "texto": [
+     "O Camahueto consegue se proliferar durante a lua cheia, ao inserir seu chifre em terra molhada por chuva com tempestade elétrica que ele não tenha gerado. O chifre se quebra na lama e ali fica até a próxima lua cheia, quando um novo Camahueto nasce. Durante esse período uma tempestade elétrica intensa toma a região. O chifre quebrado recupera-se ao longo de um mês."
+    ]
+   },
+   {
+    "nome": "Controle Climático",
+    "texto": [
+     "O Camahueto tem capacidades inatas de controle climático, emulando efeitos magias, como se utiliza-se das Partículas:",
+     "Funções:  Invocar (Ev)",
+     "Objetos: Clima (Ayu)",
+     "Características: Água (Quan), Eletricidade (Triz)",
+     "Completos: Maior (Mor), Menor (Min)"
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Golpe de Chifre",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 2m. Causa 3 Ferimentos numa Defesa Ineficaz. Em seguida, se o alvo teve uma Defesa Ineficaz ou Parcial, ele sofre mais 1 Ferimento, devido a eletricidade contida no chifre. Se o Camahueto estiver sem seu chifre, a criatura não sofre o Ferimento extra, mas é empurrada 10m para trás devido ao impacto da energia."
+    ]
+   },
+   {
+    "nome": "Canalizar Relâmpago",
+    "texto": [
+     "O Camahueto invoca um relâmpago para atingir um alvo em até 100m. Causa 4 Ferimentos numa Defesa Ineficaz. Se a criatura afetada sofreu pelo 3 Ferimentos desse ataque, ela não pode se Movimentar durante seu próximo turno. Esse ataque acumula 2 Pontos de Estresse no Camahueto."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Chifre Curativo",
+    "texto": [
+     "O Camahueto pode acumular 2 Pontos de Estresse para curar até 3 Ferimentos de um alvo em até 10m dele (incluindo a si próprio)."
+    ]
+   },
+   {
+    "nome": "Metamorfia Limitada",
+    "texto": [
+     "O Camahueto pode alterar sua cauda em duas patas, transformando-se numa espécie de rinoceronte. Enquanto nesta forma sua Movimentação em terra aumenta em +5m, e se ele se mover ao menos 10m antes de atacar uma criatura com seu chifre, causa 1 Ferimento extra."
+    ]
+   }
+  ],
+  "arquetipos": "Predador, Impetuoso",
+  "ferimentos": 8,
+  "estresse": 7,
+  "complexidade": "Difícil",
+  "movimentacao": "10m",
+  "comunicacao": false,
+  "corpo": 4,
+  "mente": 3,
+  "alma": 3
+ },
+ {
+  "nome": "Camazotz",
+  "ameaca": "Mediana",
+  "mitologia": [
+   "Camazotz, cujo nome vem das palavras Quiché kame, “Morte”, e stoz, “Morcego”, é um Deus-Morcego Maia.",
+   "No Popol Vuh — livro das tradições dos diversos povos maias —, Camazotz é mencionado como um monstro semelhante a um morcego humanoide encontrado pelos heróis gêmeos Hunahpu e Xbalanque durante sua jornada pelo Submundo chamado de Xibalba. Durante a jornada, os gêmeos são atacados por morcegos, e logo em seguida pelo próprio Camazotz, dito como protetor da “Morada dos Morcegos”. Durante o confronto, Xbalanque tem a cabeça decepada e seu irmão lhe faz uma cabeça improvisada com uma abóbora até reencontrar Camazotz e recuperá-la após uma aposta em uma partida de Pok-ta-Pok, esporte popular entre os maias que consistia em passar uma bola através de um aro sem utilizar as mãos ou os pés para conduzir a bola."
+  ],
+  "emEtmos": [
+   "Os Camaztoz são uma espécie semelhante a morcegos e acredita-se  compartilharem um antepassado comum com vampiros. Tais criaturas costumam viver em ninhos: cavernas grandes o bastante para comportar os diversos tamanhos que a espécie pode chegar e para fugir da luz do Sol que os fere. Apesar de sencientes,  os núcleos comunitárias dessa espécie geralmente seguem a “Lei do mais forte”, imposta magicamente por progenitores e Camazotz poderosos.",
+   "Assim como vampiros, Camaztoz precisam de sangue para sobreviver, porém, dado o funcionamento de sua sociedade, muitos creem possível absorver a força de seus oponentes ao beber de seu sangue. Apesar de não haver comprovação, acredita-se que o comportamento egóico e arrogante de muitos Camaztoz vem de superstimarem suas capacidades."
+  ],
+  "relatos": [
+   "— Eu vi! Vi todos eles, foi assustador, tô te falando! — diz a mulher, com tom trêmulo, de olhos esbugalhados e fixos no policial.",
+   "— Calma, então deixa eu ver se entendi… Você tava trabalhando no reparo das linhas de metrô abandonadas, e lá tinha uma infestação de morceg… — o homem mal concluiu a frase.",
+   "— NÃO ERAM MORCEGOS COMUNS, ERAM MONSTROS!  — interrompeu a mulher, abruptamente. — Eles eram enormes… Um parecia até uma mistura de morcego com gente. Cê não tá entendo, foi assustador. Eu vi um deles até devorando alguma coisa. Ele parecia sedento, como se tivesse comendo pela primeira vez em anos… eu não tive coragem de ficar olhando. Eu só corri… corri o mais rápido que dava.",
+   "— Tudo bem, respira, cê tá segura agora.",
+   "Um segundo policial se aproxima com um copo de água, observando a situação com estranhamento.",
+   "— Isso tem acontecido muito, sabe?  A gente anda recebendo muitos chamados sobre pessoas desaparecidas por aqui, você acha que foram esses bixos?",
+   "A mulher acena devagar com a cabeça, mas quando abre a boca para falar, sente um calafrio. Tudo ao seu redor congela no tempo, os policiais param de piscar, o vento deixa de correr e o mundo parece não mais girar. O ar adensifica e apenas o som de sua respiração, cada vez mais pesada, ecoa pelos túneis. Antes que pudesse perguntar o que acontecia, um outro homem surge na cena, completamente indiferente à situação estranha.",
+   "— Está tudo bem, vamos resolver isso — diz o homem, com tom calmo e reconfortante.",
+   "Ele pega as anotações do policial enquanto o tempo ainda não ousava mover-se, as guarda no bolso e, antes que a mulher tivesse tempo de processar a cena, faz sua voz ecoar no ar: “Asazi Mutimu”"
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "Soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Servente",
+    "texto": [
+     "Camazotz sempre servem a um Camazotz Primarca, líder, rei ou Deus (a nomenclatura varia de cultura para cultura). Sempre que esta criatura recebe uma ordem de a quem serve, ela é compelida a cumprí-la, a menos que passe em um Teste de Mente Dificuldade 15."
+    ]
+   },
+   {
+    "nome": "Vampirismo",
+    "texto": [
+     "Essa criatura se alimenta de sangue. Sempre que o Camazotz se alimentar dessa forma, recupera 1 Ferimento e 2 de Estresse, até um máximo de 8 Ferimentos e 16 de Estresse por dia."
+    ]
+   },
+   {
+    "nome": "Ninho",
+    "texto": [
+     "O Camazotz pode estabelecer seu ninho em uma caverna sem luz solar, de até 10Km². Enquanto estiver em seu ninho, ele trata qualquer descanso como Completo, e tem um bônus de +1 em qualquer Teste."
+    ]
+   },
+   {
+    "nome": "Proliferação",
+    "texto": [
+     "Morcegos dentro do ninho do Camazotz podem se tornar outros Camazotz após passarem 10 anos sem deixar o local, se alimentando das mesmas vítimas do criador do ninho. Alternativamente, o Camazotz pode reduzir esse tempo para apenas 1 ano alimentando os morcegos toda noite com seu próprio sangue. Quando um novo Camazotz surge, há uma chance da criatura morrer imediatamente. Role 2d6, em qualquer resultado abaixo de 10 a criatura nasce morta."
+    ]
+   },
+   {
+    "nome": "Voo",
+    "texto": [
+     "O Camazotz pode se movimentar livremente pelo ar, com até o dobro da sua movimentação normal."
+    ]
+   },
+   {
+    "nome": "Poder nas Sombras",
+    "texto": [
+     "O Camazotz pode rerrolar qualquer Teste que faça, uma vez por Teste, se estiver em escuridão completa ou parcial."
+    ]
+   },
+   {
+    "nome": "Fragilidade Solar",
+    "texto": [
+     "O Camazotz recebe -2 em qualquer Teste que faça se estiver em ambiente de luz solar abundante. Ele também sofre 1 Ferimento a mais sempre que fosse sofrer Ferimentos enquanto neste local."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Mordida Vampírica",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 1m. Causa 3 Ferimentos numa Defesa Ineficaz. Se causar Ferimentos, o Camazotz recupera 1 Ferimento e 2 de Estresse conforme bebe do sangue da vítima (descrito na Aptidão “Vampirismo”)."
+    ]
+   },
+   {
+    "nome": "(*)Golpe de Garras",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 1m. Causa 3 Ferimentos numa Defesa Ineficaz. Se realizou esse Ataque, ele pode ser feito novamente no mesmo turno como opção à Interagir com o Ambiente."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Orador",
+    "texto": [
+     "O Camazotz aprendeu a Etmos e consegue conjurar magias através dela, sabendo 2 Funções, 3 Objetos e 4 Características, além dos Complementos equivalentes ao nível 1. O Narrador tem liberdade para definir as Partículas do Grimório do Camazotz, mas pode utilizar a seguinte pré-seleção: In (Enfraquecer), Et (Controlar), Ivi (Pessoa), Ali (Animal), Eli (Elemento), Aer (Ar), Hem (Sangue), Phys (Corpo), Ten (Escuridão)."
+    ]
+   },
+   {
+    "nome": "Divindade",
+    "texto": [
+     "O Camazotz é antigo e poderoso, visto e adorado como uma divindade por um ou mais povos. Adicione +10 de Limite de Ferimento e +12 a seu Limite de Estresse. Se ele também possuir a Aptidão Variante “Orador”, adicione também +2 Funções, Objetos e Características em seu Grimório, bem como todos os Complementos."
+    ]
+   },
+   {
+    "nome": "Primarca",
+    "texto": [
+     "O Camazotz consegue comandar outros de menor poder. Demais Camazotz e morcegos que não possuam essa Aptidão são compelidos a obedecer os comandos deste, a menos que passem em Teste de Mente Dificuldade 15."
+    ]
+   },
+   {
+    "nome": "Rituais de Sangue",
+    "texto": [
+     "O Camazotz consegue executar Rituais utilizando o sangue de suas vítimas. Se estiver em seu ninho, o Camazotz pode acumular 7 pontos de Estresse, para performar um ritual de 1 hora de duração. O ritual é interrompido se o Camazotz sofrer Ferimentos nesse tempo e falhar em um Teste de Corpo Dificuldade 8. Após a conclusão do ritual, a vítima que teve seu sangue usado nele é acometida por um efeito similar a magia Etivi Phys Mutimu (Controlar Pessoa Corpo Mente) em Complexidade Milagre. A Intenção é definida pelo Camazotz ao finalizar a conjuração do ritual, e não há Teste para resistir a esse efeito."
+    ]
+   },
+   {
+    "nome": "Mortos-Vivos",
+    "texto": [
+     "É normal para uma nova geração de Camazotz que muitos não sobrevivam, porém, por força de vontade ou destino, alguns mantém-se num limiar entre a vida e a morte. A cargo do narrador, ou quando o teste da Aptidão Proliferação resultar em 2, um Camazotz Morto-Vivo surge.",
+     "Este possui uma sede por algo mais do que apenas sangue: vida. Quando um Camazotz Morto-Vivo recupera 8 Ferimentos em um único dia através de sua Aptidão Vampirismo, ele recebe 1x carga de “Essência Vital”. Ao acumular 12 “Essências Vitais”, o Camazotz começa a rejuvenescer, e perder a aparência de Morto-Vivo, transformando-se em um Camazotz Renascido, ao longo de 7 noites. Ao transformar-se dessa forma, ele aumenta  seu Limite Máximo de Ferimento e Estresse em +7, e recebe um Bônus de +1 em todos os Testes."
+    ]
+   }
+  ],
+  "arquetipos": "Furtivo, Predador, Malicioso",
+  "ferimentos": 8,
+  "estresse": 7,
+  "complexidade": "Complexa",
+  "movimentacao": "10m",
+  "comunicacao": true,
+  "corpo": 4,
+  "mente": 4,
+  "alma": 3
+ },
+ {
+  "nome": "Ixtab",
+  "ameaca": "Mediana",
+  "mitologia": [
+   "A figura de Ixtab é controversa entre historiadores hoje em dia, alguns dizendo que ela foi uma invenção moderna de interpretações de outras figuras mitológicas da cultura Maia. Então, informo-lhe algumas das interpretações sobre Ixtab.",
+   "Muitas vezes tida como a deusa maia dos enforcados, que também associava-se ao ato de sacrifício ritualístico, ou do feitio macabro de enforcar os inimigos e deixá-los expostos como sinal de força e repúdio. Outras vezes também é tida como uma figura feminina de transição entre a vida e a morte, semelhantes a guias espirituais como psicopompos ou valquírias. Em algumas outras interpretações Ixtab é vista como uma deusa da fertilidade, e a interpretação de ser a “deusa do enforcamento” vem de quando bebês nasciam com os cordões umbilicais ao redor do pescoço e sobreviviam."
+  ],
+  "emEtmos": [
+   "Ixtabs são criaturas simpáticas a espíritos e atraídas pela morte, o que leva muitos a verem-nas com maus olhos mesmo que possuam uma natureza gentil. Lembram uma mulher de aspectos cadavéricos com uma linha de energia em sua nuca que estende-se até os céus.",
+   "Sempre que uma criatura morre sua alma é desconectada do corpo, tornando-se um espírito desencarnado, ou “Alma Errante”. Tal tipo de ser é uma extensão de quem a pessoa ou criatura foi em vida, mas trata-se de um Ser Fantástico, e assim, se está no Mundano, rapidamente começa a desaparecer e ser “puxada à força” para o Mundo Fantástico. Esse processo muitas vezes é altamente traumático para a frágil existência de uma Alma Errante recém formada, levando-a a perder a consciência. Ixtabs procuram por essas almas e compartilham com elas de sua energia, mantendo-as estáveis apesar do trauma, e auxiliando na preservação de sua consciência e memórias.",
+   "Muitos pesquisadores Fantásticos acreditam que a existência de Ixtabs, e outras criaturas semelhantes, sejam essenciais para a manutenção do ciclo natural do Mundo Fantástico."
+  ],
+  "relatos": [
+   "Primeiro veio a adrenalina. Depois a dor, e só então o frio. Ela estava ali, no chão. Espera… Por que ela estava se vendo? Ai, não… Não, não, não! Não podia ser. Estava deitada com o rosto no chão e seu sangue misturava-se à água da chuva. Agora vinha o medo, e com ele a confusão.",
+   "O que ela fez pra merecer aquilo? Ok, não tinha sido exatamente uma boa pessoa, mas também não era ruim… Ou era? As gotas de chuva passavam por seu corpo como se não estivesse ali, bem… seu cadáver estava, mas ela não. Ou estava? Espera, se ela ainda conseguia pensar, isso significava que ela ainda estava viva, ou não? As histórias eram verdadeiras? Fantasmas existiam? Ela era um fantasma? Mas ainda sentia-se viva, exceto pelo frio e pela confusão. Foi então que ouviu o chiado, um som de corda esticada tensionada e a respiração forçada e esganiçada. O que era aquilo? Ai, Deus… Ela se virou devagar e viu uma figura feminina, nua e com uma corda presa à nuca. Sua feição era horrenda, seu corpo mal podia ser visto e parecia com frio, assim como ela. A mulher fantasmagórica aproximou-se e ela não soube o que fazer, estava paralisada. Mas o toque frio da mulher da corda a reconfortou. Era como se sua frágil energia fosse alimentada pela proximidade daquela figura estranha. Sua corda brilhou intensamente e as duas desapareceram da rua chuvosa onde jazia o corpo que não mais a carregava, e apareceram em um lugar melhor, mais receptivo e muito mais Fantástico."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Espiritual",
+    "texto": [
+     "Ixtab soma seu Atributo Alma em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Enviada da Morte",
+    "texto": [
+     "Ixtab é invisível para todos os seres vivos. Uma criatura viva apenas pode vê-la naturalmente se estiver com Ferimentos acumulados igual ao seu limite, ou acima do seu Limite de Estresse."
+    ]
+   },
+   {
+    "nome": "Movimento Incorpóreo",
+    "texto": [
+     "Ixtab pode se movimentar livremente pelo ar e através de qualquer matéria sólida não mágica. Objetos não mágicos não conseguem tocá-la nem causar-lhe Ferimentos."
+    ]
+   },
+   {
+    "nome": "Guia dos Mortos",
+    "texto": [
+     "Ixtabs possuem uma grande afinidade e empatia para aqueles que já se foram e espíritos desencorporados. Elas perambulam o mundo em busca de almas recém desencarnadas para acalmar e ajudá-las a recuperar a consciência quando em vida, ou rumarem para templos, santuários ou dimensões paralelas que correspondam ao seu pós-vida."
+    ]
+   },
+   {
+    "nome": "Visão Aterradora",
+    "texto": [
+     "Seres vivos são naturalmente avessos a Ixtab, sendo intimidados por sua presença. Ao vê-la pela primeira vez no dia, uma criatura não morta-viva sofre 4 pontos de Estresse."
+    ]
+   },
+   {
+    "nome": "Corda Vital",
+    "texto": [
+     "Uma corda prende Ixtab pelo pescoço. Essa corda estende-se até os céus, atravessando todo tipo de matéria (mesmo mágica) até desaparecer magicamente, entrando em uma dimensão própria. Enquanto estiver presa a essa corda, Ixtab não sofre Ferimentos. A corda pode ser cortada por uma ação mágica que causaria ao menos 3 Ferimentos ou mais de uma única vez."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Nó do Enforcado",
+    "texto": [
+     "Ixtab invoca uma Corda Vital ao redor do pescoço (ou semelhante) de um alvo em até 20m. Ela e o alvo fazem um Teste Contestado Alma-Corpo. Se perder, a criatura afetada sofre 4 Ferimentos. Se a criatura morrer dessa forma, a Ixtab pode acumular 10 Pontos de Estresse para criar uma nova Ixtab do corpo enforcado, que surge após 7 dias. Se a corda no pescoço do cadáver for cortada no intervalo de 7 dias, a nova Ixtab não nasce."
+    ]
+   },
+   {
+    "nome": "Grito do Além",
+    "texto": [
+     "Todas as criaturas que possam ouvir, em até 20m, sofrem 2 Ferimentos e acumulam 5 Pontos de Estresse numa Defesa Ineficaz."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Divindade",
+    "texto": [
+     "Aumenta +15 o Limite de Ferimentos e +20 o Limite de Estresse."
+    ]
+   },
+   {
+    "nome": "Frio Acalentador",
+    "texto": [
+     "A Ixtab emana uma aura de 20m de frio ao redor de si. A baixa temperatura acalma os mortos, mas afeta negativamente os vivos. No começo do turno de Ixtab, todas as criaturas consideradas como mortas-vivas recuperam 3 pontos de Estresse, e criaturas consideradas vivas acumulam 3 pontos de Estresse."
+    ]
+   }
+  ],
+  "arquetipos": "Amigável, Furtiva",
+  "ferimentos": 6,
+  "estresse": 10,
+  "complexidade": "Complexa",
+  "movimentacao": "10m",
+  "comunicacao": true,
+  "corpo": 2,
+  "mente": 5,
+  "alma": 6
+ },
+ {
+  "nome": "Tzitzimitl",
+  "ameaca": "Mediana",
+  "mitologia": [
+   "Na mitologia asteca as Tzitzimimeh (plural) eram entidades associadas às estrelas, escuridão e caos aparecendo em ciclos de 52 anos e durante eclipses para devorar o sol e trazer o fim dos tempos. Eram geralmente retratadas como figuras esqueléticas unicamente femininas que vestem longas saias e adereços de ossos. No entanto, apesar de controverso, essas entidades também eram reconhecidas como figuras de proteção feminina e fertilidade, que apenas voltavam-se “contra a humanidade” durante períodos de instabilidade cósmica como em eclipses, ou ao final do calendário (período de 52 anos).",
+   "Para evitar a instabilidade cósmica que faria as Tzitzimimeh virem à terra e devorar o sol era necessário a feitura de um ritual conhecido como xiuhmolpilli, ou Cerimônia no Novo Fogo. O evento consistia na renovação de energia — associado a renovação do calendário — e de bens materiais, que consistia no descarte de artigos preciosos, sangria autoinfligida, queima ritualística de casas que culminavam até mesmo no sacrifício voluntário de uma pessoa que teria seu coração arrancado e entregue ao fogo."
+  ],
+  "emEtmos": [
+   "No Mundo Fantástico as Tzitzimimeh vivem em pequenos núcleos familiares, são altamente inteligentes e profundamente ligadas com a natureza, mas são cautelosas com estranhos e defensoras de seus espaços. Sua cultura está profundamente ligada com as estrelas, o sol e a lua, preferindo habitar o Mundano, em Santuários Espontâneos isolados.",
+   "Governos Fantásticos já tiveram diversos conflitos com grupos de Tzitzimimeh, dada sua predileção por viver no Mundano (por conta da previsibilidade dos corpos celestes), e assim há vários tratados de convivência entre os governos fantásticos e as comunidades Tzitzimimeh registradas (principalmente no México)."
+  ],
+  "relatos": [
+   "Relatório da Missão: Gostaria de dizer que os primeiros dias de negociações foram bons, mas estou incerto disso. Havia um verdadeiro Coven de Tzitzimitimeh reunindo-se na Avenida dos Mortos em Teotihuacan, tanto que o próprio governo mexicano precisou interditar o local para turistas. Claro que alguns mundanos curiosos ignoraram as ordens e precisamos agir, mas nada grave. O motivo de sua congregação é óbvio, o Eclipse próximo, mas o intuito ainda é incerto. Meus colegas Buscadores possuem diversas teorias, mas nosso trabalho não é especular. As Tzitzimimeh desejam ser deixadas em paz enquanto realizam um ritual próximo ao Eclipse, mas sem sabermos seu intuito não podemos simplesmente deixá-las fazerem o que desejam. Amanhã continuaremos com mais negociações, espero que possamos pelo menos entender seus motivos.",
+   "- Nikolas Rurik, Buscador Chefe. 1994."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Espiritual",
+    "texto": [
+     "Tzitzimitl soma seu Atributo Alma em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Eclipse",
+    "texto": [
+     "Enquanto Tzitzimitl estiver numa Cena em que um eclipse ocorra, ela recebe um bônus de +3 em todos os Testes que faça, sofre 1 Ferimento a menos de qualquer fonte e causa 1 ferimento extra sempre que fosse causar Ferimentos."
+    ]
+   },
+   {
+    "nome": "Controle Ígneo",
+    "texto": [
+     "Tzitzimitl consegue emular magias que controlam o fogo de forma natural, como se possuísse o seguinte Grimório:",
+     "Função: Controlar (Et)",
+     "Objeto: Elemento (Eli)",
+     "Característica: Fogo (Ig)",
+     "Complemento: Maior (Mor), Menor (Min), Forma: Esfera (San), Forma: Barreira (Sar), Forma: Objeto Genérico (Sin), Inerte (Itam)"
+    ]
+   },
+   {
+    "nome": "Rituais",
+    "texto": [
+     "Se estiverem juntas, 5 Tzitzimimeh conseguem realizar poderosos rituais de 1 dia de duração. Os rituais envolvem dança, oferendas e o que mais o Narrador desejar acrescentar. Após 24 horas ininterruptas de rituais as Tzitzimimeh acumulam 10 pontos de Estresse e um dos seguintes efeitos pode ser aplicado:",
+     "Esconder o Sol: Um Eclipse se inicia. Ele perdura por 24 horas, e não pode ser desfeito mesmo com magias Milagre.",
+     "Renovação: Todas as outras criaturas em até 30Km de onde o ritual aconteceu magicamente curam-se de qualquer doença ou ferimento que as assole. Elas curam todos os Ferimentos e Estresse.",
+     "Fertilidade: Ao final do ritual, todos os seres vivos em até 30Km recebem a “Marca da Fertilidade” que perdura até se reproduzirem. Qualquer criatura com a marca, que consiga se reproduzir com uma quantidade de tempo associada a tal, tem sua duração cortada pela metade. Assim que recebe a marca, Flora cresce desenfreadamente por uma semana contínua, dando frutos, florescendo e se expandindo.",
+     "Expurgo: Fogo vindo dos céus calcina toda uma área de 30Km ao redor do ritual. Pelas próximas 24 horas, todas as criaturas e objetos dentro da área afetada sofrem 2 Ferimentos a cada hora (ou a cada fim de rodada se estiverem em uma Cena de Combate). Além disso, nenhum Descanso pode ser feito no local e magias NÃO TRIVIAIS acumulam 3 Pontos de Estresse adicional para serem conjuradas.",
+     "Após realizar um ritual, as Tzitzimitl envolvidas só podem fazê-lo novamente (mesmo se forem efeitos diferentes) após 365 dias."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Pancada (Ataque)",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 1m. Causa 2 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "(*)Ataque de Cobra (Ataque)",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 2m. Causa 3 Ferimentos numa Defesa Ineficaz. Pode ser feito como Interação com o Ambiente."
+    ]
+   },
+   {
+    "nome": "Explosão Solar (Eclipse)",
+    "texto": [
+     "Só pode ser feito durante um Eclipse e acumula 3 Pontos de Estresse ao utilizar essa Aptidão. Cria uma explosão de fogo de 10m de raio, proveniente da Tzitzimitl. Todas as outras criaturas pegas na explosão sofrem 4 Ferimentos numa Defesa Ineficaz."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Frágil",
+    "texto": [
+     "Sofre 1 Ferimento extra sempre que fosse sofrer Ferimentos."
+    ]
+   },
+   {
+    "nome": "Bruto",
+    "texto": [
+     "Sofre 1 Ferimento a menos de qualquer fonte."
+    ]
+   },
+   {
+    "nome": "Orador",
+    "texto": [
+     "A Tzitzimitl aprendeu a Etmos e consegue conjurar magias através dela, sabendo 2 Funções, 3 Objetos e 4 Características, além dos Complementos equivalentes ao nível 1. O Narrador tem liberdade para definir as Partículas do Grimório."
+    ]
+   },
+   {
+    "nome": "Santuário de Eclipse",
+    "texto": [
+     "Enquanto a Tzitzimitl estiver presente em uma Cena em que um Eclipse aconteça, um Santuário Rank 2 de 30Km é estabelecido ao seu redor (movimentando-se junto a ela)."
+    ]
+   },
+   {
+    "nome": "Sacerdotisa",
+    "texto": [
+     "A Tzitzimitl consegue executar seus rituais sozinha e ao acumular 5 pontos de Estresse extra, seus efeitos são aplicados tanto no mundo Mundano quanto no Fantástico, ao mesmo tempo."
+    ]
+   }
+  ],
+  "arquetipos": "Cauteloso, Bando",
+  "ferimentos": 9,
+  "estresse": 8,
+  "complexidade": "Difícil",
+  "movimentacao": "10m",
+  "comunicacao": true,
+  "corpo": 5,
+  "mente": 3,
+  "alma": 4
+ },
+ {
+  "nome": "Cipactli",
+  "ameaca": "Alta",
+  "mitologia": [
+   "Cipactli, uma criatura da mitologia asteca, é descrita como um monstro marinho primordial, composta por uma mistura de Crocodilo, Peixe e Sapo. Descrita com uma fome eterna cujas articulações são formadas por mandíbulas, feitas para devorar qualquer coisa o mais rápido possível.",
+   "Como um monstro primordial, acredita-se ter  poder sobre a terra e as nuvens, recebendo assim o título de Deus da Terra e dos Terremotos. No Popol Vuh (Texto que relata diversas histórias dos povos mesoamericanos) é mencionado que o demônio dos terremotos, Zipacna, é uma derivação/descente de Cipactli.",
+   "Em outras histórias, Cipactli é atraída por uma isca feita por Tezcatlipoca (A deidade principal da cultura asteca), este que consegue pescar-la, e utiliza seu corpo para criar o mundo."
+  ],
+  "emEtmos": [
+   "Cipactli é uma criatura de proporções titânicas, cujo mero avistamento próxima de moradias, é motivo de alerta e acionamento imediato de Buscadores. Estas apresentam uma fome momentânea e anual, porém tremenda,  cujo regime alimentar amplo cobre qualquer matéria orgânica ou mineral.",
+   "Cipactlis geralmente atacam apenas durante a caça, ou quando se sentem ameaçadas. Além da fome, também são conhecidas por provocar terremotos terríveis, seja como consequência de sua movimentação ou provocados intencionalmente. Tais tremores, principalmente na época de caça ou de troca de casca, são violentos  o bastante ao ponto de se refletirem até no Mundano. Há relatos de Cipactlis avistadas dormindo pacificamente durante terremotos e dimensões de bolso paralelas surgindo dentro da fissuras e fendas criadas pelo evento.",
+   "Pela mistura de sua ferocidade durante a fome, e os tremores que  acompanham sua movimentação, muitos ambientalistas Fantásticos tentam guiar Cipactlis para a água, ou locais mais remotos, onde podem se movimentar sem causar  grandes problemas."
+  ],
+  "relatos": [
+   "Relatório #480 - 26/12/2004: Novos registros na região costeira foram coletados, e terremotos de magnitude 9 foram captados pelos medidores. A falta de placas tectônicas na região, somado ao histórico local, sugerem que a causa mais provável seria uma Cipactli presente em cavernas subterrâneas marítimas. Iremos até o local para confirmar suspeitas e analisar o caso. Assinado: Dr. Leandro M.",
+   "Relatório #481 - 27/12/2004: Encontramos as cavernas e estamos acampados na região do terremoto à procura da fonte exata. Porém, tanto as leituras locais quanto a visão da paisagem em si estão estranhas, não tivemos contato com nenhum animal até o momento, e muito da vegetação rasteira desapareceu deixando uma vasta área da mata densa simplesmente vazia, sem nenhum sinal da Cipactli. Seguiremos com mais análises. Assinado: Dr. Leandro M.",
+   "Relatório #482 - 28/12/2004: Encontramos a fonte do problema. Aparentemente há um portal dimensional ainda aberto na região do terremoto. A equipe de campo analisou e não localizou a Cipactli que o criou. Chegamos à conclusão de que foi originado de um efeito natural, e não com uso de magia. Temos---------",
+   "Relatório #483 - 05/01/2005:  Estávamos errados, a Cipactli não causou o terremoto, mas  sintonizou-se com ele e o amplificou, criando uma dimensão de bolso maior que o esperado, que a aprisionou. Já tivemos casos parecidos antes, mas não nessa escala. Eu fui  puxado para dentro do portal, e lá haviam várias Cipactlis famintas, devorando todas as árvores e animais que acabaram lá dentro. É questão de tempo até que tudo na dimensão seja devorado e as Cipactlis saiam em busca de mais comida. Estou enviando o alerta vermelho para as autoridades da região. Esse portal está a poucos quilômetros da cidade que já foi afetada pelo tsunami provocado pelo terremoto, e novas tragédias precisam ser evitadas o quanto antes. Assinado: Dr. Leandro M."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "Cipactli soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Bruto",
+    "texto": [
+     "A Cipactli sofre 1 Ferimento a menos de qualquer fonte."
+    ]
+   },
+   {
+    "nome": "Anfíbio",
+    "texto": [
+     "A Cipactli consegue respirar dentro e fora d’água. Ela também consegue nadar na mesma velocidade com que caminha."
+    ]
+   },
+   {
+    "nome": "Fome Insaciável",
+    "texto": [
+     "A Cipactli se alimenta de qualquer coisa, seja orgânico ou mineral. Ela sente fome apenas uma vez por ano, no entanto, durante esse tempo ela está ativa e caçando. Ao sentir fome a Cipactli se alimenta de qualquer coisa ao seu redor, só parando após consumir 1000 toneladas de alimento. O processo de alimentação da Cipactli causa terremotos fortíssimos em toda região ao seu redor, que são sentidos até mesmo no Mundano."
+    ]
+   },
+   {
+    "nome": "Titânico",
+    "texto": [
+     "Cipactlis são criaturas de tamanho colossal, resistentes e poderosas. Adicione +20 ao seu Limite de Ferimentos e +8 ao seu Limite de Estresse (já contabilizado na ficha)."
+    ]
+   },
+   {
+    "nome": "Proliferação",
+    "texto": [
+     "Cipactlis se reproduzem de forma assexual, ao provocarem terremotos e debatendo-se contra as paredes de uma caverna subaquática para trocarem de escamas e crescerem de tamanho. Elas abandonam seu antigo exoesqueleto de escamas, e, no anterior, uma nova Cipactli infante nasce ao longo de uma semana. Isso pode acontecer apenas uma vez a cada 10 anos. Os Terremotos provocados pelo nascimento de uma nova Cipactli ecoam até no Mundano, e são capazes de destruir cidades inteiras."
+    ]
+   },
+   {
+    "nome": "Passo Tremor",
+    "texto": [
+     "Os passos da Cipactli podem causar pequenos tremores na terra. Sempre que ela se movimentar por terra, pode forçar todas as criaturas em contato com o solo na Cena a sofrer 1 Ferimento e realizar um Teste de Corpo Dificuldade 12, numa falha, as criaturas caem no chão e precisam utilizar sua Interação com Ambiente para se levantar."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Golpe de Garras",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 10m. Causa 5 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "Mordida Múltipla",
+    "texto": [
+     "Realiza um ataque desarmado contra até 5 alvos em até 5m. Causa 3 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "Causar Terremoto",
+    "texto": [
+     "Todas as outras criaturas na Cena sofrem 1 Ferimento numa Defesa Ineficaz. Aumente esse dano em 1, para cada outro terremoto provocado na Cena. As criaturas que sofrerem Ferimentos dessa forma precisam realizar um Teste de Corpo Dificuldade 12. Numa falha, elas caem no chão e precisam utilizar sua Interação com Ambiente para se levantar."
+    ]
+   }
+  ],
+  "variantes": [
+   {
+    "nome": "Primordial",
+    "texto": [
+     "A primeira de todas as Cipactlis, que originou as demais e de quem os antigos mitos e lendas Mundanas referenciam. Aumente todos os Ferimentos causados por essa criatura em +2, e a redução de dano de sua Aptidão “Bruto” para 2. Também aumente seu Limite de Ferimento em +10 e seu Limite de Estresse em +8 (para além do que já é aumentado na ficha regular)."
+    ]
+   },
+   {
+    "nome": "Criador de Mundos",
+    "texto": [
+     "Quando um terremoto acontece ao redor da Cipactli, seus poderes místicos podem criar dimensões paralelas, com Portais do Meio de entrada nas fissuras que o terremoto abriu. Sempre que um terremoto acontece num local onde a Cipactli se encontra, ela realiza um Teste de Alma Dificuldade 10. Se passar, uma dimensão paralela é criada. A Cipatcli não possui controle sobre essa dimensão, sua forma, leis metafísicas ou o que existe ali dentro (esses são fatores narrativos definidos pelo Narrador). Essa dimensão existe enquanto as fissuras permanecerem abertas. Quando a dimensão deixa de existir, qualquer coisa ou pessoa não oriunda dela sofre 15 Ferimentos antes de ser magicamente jogada para fora da dimensão, aparecendo onde outrora havia a fissura."
+    ]
+   }
+  ],
+  "arquetipos": "Cauteloso",
+  "ferimentos": 31,
+  "estresse": 17,
+  "complexidade": "Difícil",
+  "movimentacao": "10m",
+  "comunicacao": false,
+  "corpo": 7,
+  "mente": 3,
+  "alma": 5
+ },
+ {
+  "nome": "Huay Chivo",
+  "ameaca": "Alta",
+  "mitologia": [
+   "Este era um perigoso feiticeiro da mitologia maia que, segundo a lenda, vendeu sua alma para Kisim. Em troca, Huay Chivo ganhou uma quantidade considerável de poder, além da capacidade de se transformar em uma mistura de humano e bode.",
+   "Ele escondia-se como uma pessoa normal durante o dia e, durante a noite, atacava viajantes e o gado local, o que desenvolveu a lenda da criação do Chupa Cabra. Também dizia a lenda que o olhar de Huay Chivo era capaz de infectar o interlocutor com uma severa doença provocando febres terríveis e até mesmo a morte."
+  ],
+  "emEtmos": [
+   "Segundo histórias Fantásticas, dizem que Huay Chivo foi a única pessoa capaz de encontrar a moradia selada de Kisim no subsolo. A veracidade das histórias ainda precisam ser confirmadas, mas a verdade é que Huay Chivo foi de fato um Orador real que, em algum momento, foi amaldiçoado por Kisim, transformando-se numa criatura Fantástica de grandes poderes.",
+   "Sua mera presença é capaz de provocar uma terrível doença e sua maldição garante que pessoas mortas próximas dele tornem-se Chupa Cabras sob seu comando, capazes até mesmo de revivê-lo caso morra."
+  ],
+  "relatos": [
+   "Apesar dos Mundanos serem perfeitamente capazes de autodestruição, existem diversas ameaças ao seu modo de vida no Fantástico. Uma das maiores delas é Huay Chivo. Um orador ancestral amaldiçoado por uma das principais deidades Maia, ele é capaz de mudar de forma parcialmente, é altamente inteligente e espalha sua maldição em forma de doença através de sua mera presença por todo lugar onde passa. Huay Chivo é cruel, não tem o menor problema em manipular cidades inteiras para conseguir seus objetivos e carece de qualquer senso de empatia e pudor. Toda vez em que encontro rastros desse maldito, descubro que ele desenvolveu novos requintes de crueldade. De hipnotizar vilas rurais inteiras a sacrificar seus animais em sua homenagem, a até mesmo forçar pais a assassinar os próprios filhos e criar estátuas de carne macabras em sua adoração, muitos já foram vítimas de suas práticas. Apesar de já tê-lo derrotado algumas vezes, nunca consegui pôr fim de fato em sua existência. Ele sempre parece ter algum simulacro, ou forma de escapar. Mas não descansarei até finalmente nos vermos livres dessa atrocidade ambulante.",
+   "- Relato de Valéria “La Calavera” Torres, líder dos Buscadores no México."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "Huay Chivo soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Fonte de Mitos",
+    "texto": [
+     "Essa criatura é a origem de histórias e lendas. Ela possui +16 em seu Limite de Ferimentos e Estresse (já contabilizado na ficha)."
+    ]
+   },
+   {
+    "nome": "Santuário de Adoração",
+    "texto": [
+     "Huay Chivo entendeu que fé e adoração estão entre as principais formas de controle e poder. Locais que adoram e louvam Huay Chivo como uma entidade são considerados seu Ninho. Enquanto estiver em seu ninho, Huay Chuvo trata qualquer descanso como Completo, e tem um bônus de +2 em qualquer Teste. Seu ninho é também considerado um Santuário Rank 2."
+    ]
+   },
+   {
+    "nome": "Amaldiçoado",
+    "texto": [
+     "Huay Chivo foi amaldiçoado pelo senhor do Xibalba, Kisim. Enquanto estiver na presença dele, Huay Chivo não pode se Movimentar, Agir ou Interagir com o Ambiente (a menos que Kisim permita). A primeira vez na rodada em que Huay Chivo vê a imagem de Kisim (mesmo que ele não esteja de fato presente), ele realiza um Teste de Mente Dificuldade 12. Numa falha, sofre 5 de Estresse e não pode conjurar magias em seu próximo turno."
+    ]
+   },
+   {
+    "nome": "Presença Infecciosa",
+    "texto": [
+     "Parte da maldição de Huay Chivo se manifesta através de doenças contagiosas provocadas por sua presença. Se estiver na mesma Cena de jogo que o Huay Chivo (ou até 30m dele), no início do seu turno, a criatura realiza um Teste de Corpo Dificuldade 12. Numa falha, a criatura adquire uma carga da “Doença do Bode”."
+    ]
+   },
+   {
+    "nome": "Doença do Bode",
+    "texto": [
+     "Essa é uma enfermidade mágica que apenas pode ser removida através de magias que tenham essa Intenção (independente da Complexidade da magia, apenas 1 carga é removida por magia feita). Ela se agrava através do acúmulo de cargas da “Doença do Bode”, da seguinte forma:",
+     "1 carga: A criatura sofre de uma febre debilitante. Em seu turno ela deve escolher entre se Movimentar, Agir ou Interagir com o Ambiente para executar apenas um.",
+     "2 cargas: Escaras, feridas, pústulas e todo tipo de machucados consomem o corpo da vítima. Ao final de cada rodada de combate (ou a cada hora), a criatura sofre 1 Ferimento.",
+     "3 cargas: A criatura morre no próximo pôr, ou nascer, do sol (o que acontecer primeiro)."
+    ]
+   },
+   {
+    "nome": "Senhor das Cabras",
+    "texto": [
+     "Huay Chivo aprendeu formas de contaminar outras criaturas com parte de sua maldição. Sempre que uma criatura morre em até 30m de Huay Chivo, ele pode acumular 4 pontos de Estresse para transformá-la em uma criatura “Chupa Cabra” (ver ficha), que adentra a Ordem de Iniciativa na próxima rodada obedecendo a todos os comandos do Huay Chivo. O mesmo acontece, ignorando distância e requerimento de Pontos de Estresse, caso uma criatura afetada pela Doença do Bode morra."
+    ]
+   },
+   {
+    "nome": "Renascimento",
+    "texto": [
+     "Após morrer, o Huay Chivo renasce no próximo pôr do sol em um Chupa Cabra criado por sua habilidade “Senhor das Cabras” que habite um Ninho Contaminado (ver ficha do Chupa Cabra)."
+    ]
+   },
+   {
+    "nome": "(*)Metamorfose Parcial",
+    "texto": [
+     "Huay Chivo pode mudar de forma como opção à sua Interação com o Ambiente. Ele pode se transformar em qualquer criatura Mundana, incluindo assumir a forma de outras pessoas. No entanto, graças a sua maldição, em qualquer forma que assuma ele deve manter ao menos uma característica de cabra (pés, pelo, olhos, chifres, etc.)."
+    ]
+   },
+   {
+    "nome": "Orador",
+    "texto": [
+     "Huay Chivo aprendeu a Etmos e consegue conjurar magias através dela. Seu Grimório possui as seguintes Partículas",
+     "Funções: Ferir (Im), Enfraquecer (En), Controlar (Et)",
+     "Objetos: Pessoa (Ivi), Animais (Ali), Alma (Ani), Sentidos (Una)",
+     "Características: Corpo (Phys), Veneno (Tox), Emoção (Bhas), Necrótico (Necro), Loucura (Mok).",
+     "Complementos: Todos."
+    ]
+   },
+   {
+    "nome": "Totem",
+    "texto": [
+     "Huay Chivo possui um totem Rank 1 na forma de piercings em seu corpo. Seu totem é magicamente mais resistente que o normal, e possui encantamentos que o impedem de ser removido até por magias Milagres e apenas quebra-se após sofrer 30 Ferimentos destinados exclusivamente ao Totem. Ao utilizar sua Aptidão “Renascimento”, seu totem acompanha o novo corpo de Huay Chivo."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "(*)Golpe de Garras",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 1m. Causa 3 Ferimentos numa Defesa Ineficaz. Pode ser realizado como Interação com Ambiente se tiver realizado esse mesmo ataque como Ação nesse turno."
+    ]
+   },
+   {
+    "nome": "Golpe de Cauda",
+    "texto": [
+     "Realiza um ataque com arma desarmado contra 1 alvo em até 2m. Causa 4 Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "Agravar Infecção",
+    "texto": [
+     "Força uma criatura que o Huay Chuvo possa ver e que possua 1 carga de Doença do Bode a realizar um Teste de Corpo Dificuldade 12, ganhando 1 carga adicional numa falha."
+    ]
+   }
+  ],
+  "variantes": [],
+  "arquetipos": "Malicioso, Ardiloso",
+  "ferimentos": 24,
+  "estresse": 28,
+  "complexidade": "Milagre",
+  "movimentacao": "12m",
+  "comunicacao": true,
+  "corpo": 4,
+  "mente": 6,
+  "alma": 8
+ },
+ {
+  "nome": "Hun Camé",
+  "ameaca": "Alta",
+  "mitologia": [
+   "Hun Camé é uma das principais Deidades da cultura Maia, sendo um dos governantes do Xibalba, o submundo, ao lado de Vucub Camé. Ambos são mencionados no Popol Vuh (livro que relata diversas histórias das culturas mesoamericanas), irritando-se com o barulho e distrações provocadas por Hun-Hunapú (que festeja exacerbadamente no mundo superior), e criando um plano para fazê-lo sofrer. Assim convidaram Hun-Hunahpú, Deus do jogo de bola (Pok-ta-Pok, um esporte onde o jogador deve controlar a bola apenas com o peito e quadril e arremessá-la através de um aro na vertical na parede), a participar de desafios, secretamente  elaborados para serem impossíveis e torturar o Deus até que ele tirasse a própria vida.",
+   "Posteriormente, os dois filhos gêmeos de Hun-Hunahpú, Hunahpú e Ixbalanqué, durante uma partida de Pok-ta-Pok, também incomodaram  Vucub Camé e Hun Camé com seu barulho. Eles planejam repetir o que fizeram com o pai dos gêmeos, convidando-os para uma partida armada de Pok-ta-Pok. Ao chegarem, os gêmeos foram surpreendidos pelos desafios, mas foram capazes de enganar os governantes do Xibalba, levando-os a uma armadilha que os trouxe para o mundo mortal. Lá Hun Camé e Vucub Camé participaram de um ritual de sacrifício, e os gêmeos foram capazes de vingar seu pai."
+  ],
+  "emEtmos": [
+   "Hun Camé, vive próximo de Vucub Camé, e é ultra protetor com o irmão, sendo a causa de diversas discussões entre os dois. Hun Camé tem espírito livre, sempre mais sorridente e alegre que sua contra parte, principalmente quando o quesito é provações físicas, onde jaz sua verdadeira paixão.",
+   "A aparência dos irmãos está em constante mudança, conforme seus corpos constantemente passam por todos os estágios da vida; hora jovem e viril, velho e adoecido e finalmente lembrando um cadáver em estágio avançado de decomposição, para finalmente regenerar-se e retornar a sua aparência vívida. Ambos compartilham tal ciclo, porém em momentos opostos; enquanto um está “vívido” e outro jaz “cadavérico”.",
+   "Dada sua paixão por combates, Hun Camé tornou-se responsável pelo treinamento e comando da força de combate de seus subordinados, assegurando que ninguém invada ou ameace seus domínios.  Mas acima de tudo, espera que seu irmão, conhecido por “comprar briga”, lhe forneça qualquer motivo que seja para mostrar sua proeza física."
+  ],
+  "relatos": [
+   "“Eles são malucos, eu te juro! Eu tava lá, cuidando da minha vida, e vi a fortaleza voadora deles de longe, e pensei: ‘Pô, é isso mesmo que eles chamam de Xibalba?’, um lugar pequeno, todo podre, carcomido e tudo. Mas eu nem liguei, sabia que eles gostavam de uma confusão, então nem cheguei mais perto, apenas segui meu caminho de volta para a minha casa no Mundano.”",
+   "“O CARA ME SEGUIU ATÉ LÁ, BROTHER! NO MUNDANO! Falando que eu invadi o território dele, que eu precisava pagar pela minha audácia, e coisa do tipo, tá ligado? Aí eu fiz o que dava, né? Voltei pro Fantástico para não ter Buscadores no meu pé, de novo, e fui falar com os dois. E tavam lá… O Hun se tremendo todo, parecia que tava doido pra pular em mim, e o Vucub falava, e falava, e falava que meu Deus, parecia que não ia terminar nunca, chato pra caralho.”",
+   "“Eu tinha estudado sobre eles, tá ligado? Então aproveitei pra propor um desafio, tipo um julgamento por combate, manja? Propus uma corrida até Coatlus, o Hun quase pulou de alegria concordando. Disse que era com ele mesmo, e que era pro seu ‘irmãozinho’ não se preocupar que eu não ia escapar. Quase me matei de cansaço e Estresse para chegar aqui antes dele. Foi aí que eu comecei a gritar por ajuda, e os professores me viram e vocês chegaram”. Relatava o adolescente para os Buscadores que o encaravam preocupados e tomavam  anotações, até cortarem o silêncio:",
+   "“Teremos que reforçar a segurança dos arredores, os dois não vão desistir. E eles não são seres fáceis de lidar, você fez bem em evitar ficar no Mundano, mas agora precisamos pensar nos próximos passos. Infelizmente, você tá fodido.”"
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente de Corpo",
+    "texto": [
+     "Hun Camé soma seu Atributo Corpo em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Metamorfose Constante",
+    "texto": [
+     "O corpo de Hun Camé  vive em um constante ciclo de estágios, descritos abaixo:",
+     "Corpo Vívido: Enquanto estiver neste estágio a criatura é invulnerável e não sofre Ferimentos nem Estresse. No final do seu turno, ela avança para o próximo estágio.",
+     "Corpo Idoso Adoecido: Este estágio não confere bônus e nem desvantagens para a criatura. No final do turno, ela avança para o próximo estágio",
+     "Corpo Cadavérico: Enquanto estiver neste estágio, a criatura recebe 1 Ferimento extra sempre fosse sofrê-lo. No final do turno, ela retorna para o estágio  de “Corpo Vívido”."
+    ]
+   },
+   {
+    "nome": "Diarquia",
+    "texto": [
+     "Enquanto Hun Camé estiver em uma Cena de jogo com Vucub Camé, Hun Camé consegue tornar uma Defesa Parcial ou Completa em Ineficaz. Isso pode ser feito até 3 vezes por dia."
+    ]
+   },
+   {
+    "nome": "Superestimar o Inimigo (Fraqueza)",
+    "texto": [
+     "Hun Camé é um guerreiro exemplar, mas acredita que seus oponentes são tão habilidosos quanto ele. Quando ele realiza um ataque, uma criatura a 9m de distância pode usar sua Reação para fingir que irá realizar um contra golpe poderoso. A criatura realiza um teste de Mente, Dificuldade 12, com o propósito de enganar, em um sucesso, Hun Camé se distrai e tem -2 na rolagem de ataque ou de conjuração e causa -1 Ferimento caso ainda acerte. Se Vucub Camé estiver na mesma Cena, então ele também possui esta Aptidão."
+    ]
+   },
+   {
+    "nome": "Divindade",
+    "texto": [
+     "Hun Camé possui +18 de Limite de Ferimento e +9 de Limite de Estresse (já calculado na ficha)."
+    ]
+   },
+   {
+    "nome": "(*)Mestre em Armas",
+    "texto": [
+     "Essa criatura consegue emular a magia Evexa Impe (Criar Inanimado Arma). Conjurações dessa forma podem ser utilizadas como opção a  Interação com o Ambiente."
+    ]
+   },
+   {
+    "nome": "Guerreiro Treinado",
+    "texto": [
+     "Hun Camé é um deus Guerreiro, treinado para enfrentar qualquer inimigo e superar qualquer percalço. Ele pode utilizar sua Reação para esquivar-se ou absorver um ataque ou magia, se o fizer não sofre nenhum Ferimento,  acumulando 3 de Estresse no lugar."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Pancada (Ataque)",
+    "texto": [
+     "Hun Camé realiza um Ataque Desarmado contra um alvo em até 1m de distância, causando 3 de Ferimento numa defesa ineficaz."
+    ]
+   },
+   {
+    "nome": "Golpe de Macuahuitl (Ataque)",
+    "texto": [
+     "Hun Camé realiza um Ataque de Arma Branca contra um alvo em até 1m de distância, causando 5 de Ferimentos numa Defesa Ineficaz."
+    ]
+   },
+   {
+    "nome": "Golpe à Distância (Ataque)",
+    "texto": [
+     "Hun Camé um Ataque de Arma à Distância contra um alvo em até 50m de distância, causando 4 de Ferimentos numa defesa ineficaz."
+    ]
+   }
+  ],
+  "variantes": [],
+  "arquetipos": "Impetuoso",
+  "ferimentos": 30,
+  "estresse": 20,
+  "complexidade": "Difícil",
+  "movimentacao": "15m",
+  "comunicacao": true,
+  "corpo": 8,
+  "mente": 2,
+  "alma": 5
+ },
+ {
+  "nome": "Vucub Camé",
+  "ameaca": "Alta",
+  "mitologia": [
+   "Vucub Camé é uma das principais Deidades da cultura Maia, sendo um dos governantes do Xibalba, o submundo, ao lado de Hun Camé. Ambos são mencionados no Popol Vuh (livro que relata diversas histórias das culturas mesoamericanas), irritando-se com o barulho e distrações provocadas por Hun-Hunapú (que festeja exacerbadamente no mundo superior), e criando um plano para fazê-lo sofrer. Assim convidaram Hun-Hunahpú, Deus do jogo de bola (Pok-ta-Pok, um esporte onde o jogador deve controlar a bola apenas com o peito e quadril e arremessá-la através de um aro na vertical na parede), a participar de desafios, secretamente  elaborados para serem impossíveis e torturar o Deus até que ele tirasse a própria vida.",
+   "Posteriormente, os dois filhos gêmeos de Hun-Hunahpú, Hunahpú e Ixbalanqué, durante uma partida de Pok-ta-Pok, também incomodaram  Vucub Camé e Hun Camé com seu barulho. Eles planejam repetir o que fizeram com o pai dos gêmeos, convidando-os para uma partida armada de Pok-ta-Pok. Ao chegarem, os gêmeos foram surpreendidos pelos desafios, mas foram capazes de enganar os governantes do Xibalba, levando-os a uma armadilha que os trouxe para o mundo mortal. Lá Hun Camé e Vucub Camé participaram de um ritual de sacrifício, e os gêmeos foram capazes de vingar seu pai."
+  ],
+  "emEtmos": [
+   "Hun Camé, vive próximo de Vucub Camé, e é ultra protetor com o irmão, sendo a causa de diversas discussões entre os dois. Hun Camé tem espírito livre, sempre mais sorridente e alegre que sua contra parte, principalmente quando o quesito é provações físicas, onde jaz sua verdadeira paixão.",
+   "A aparência dos irmãos está em constante mudança, conforme seus corpos constantemente passam por todos os estágios da vida; hora jovem e viril, velho e adoecido e finalmente lembrando um cadáver em estágio avançado de decomposição, para finalmente regenerar-se e retornar a sua aparência vívida. Ambos compartilham tal ciclo, porém em momentos opostos; enquanto um está “vívido” e outro jaz “cadavérico”.",
+   "Tudo que Vucub Camé toca começa a decompor, provocando o apodrecimento de tudo ao seu redor, semelhante ao submundo, sendo este um dos principais fatores para a aparência mitológica do Xibalba."
+  ],
+  "relatos": [
+   "“Eles são malucos, eu te juro! Eu tava lá, cuidando da minha vida, e vi a fortaleza voadora deles de longe, e pensei: ‘Pô, é isso mesmo que eles chamam de Xibalba?’, um lugar pequeno, todo podre, carcomido e tudo. Mas eu nem liguei, sabia que eles gostavam de uma confusão, então nem cheguei mais perto, apenas segui meu caminho de volta para a minha casa no Mundano.”",
+   "“O CARA ME SEGUIU ATÉ LÁ, BROTHER! NO MUNDANO! Falando que eu invadi o território dele, que eu precisava pagar pela minha audácia, e coisa do tipo, tá ligado? Aí eu fiz o que dava, né? Voltei pro Fantástico para não ter Buscadores no meu pé, de novo, e fui falar com os dois. E tavam lá… O Hun se tremendo todo, parecia que tava doido pra pular em mim, e o Vucub falava, e falava, e falava que meu Deus, parecia que não ia terminar nunca, chato pra caralho.”",
+   "“Eu tinha estudado sobre eles, tá ligado? Então aproveitei pra propor um desafio, tipo um julgamento por combate, manja? Propus uma corrida até Coatlus, o Hun quase pulou de alegria concordando. Disse que era com ele mesmo, e que era pro seu ‘irmãozinho’ não se preocupar que eu não ia escapar. Quase me matei de cansaço e Estresse para chegar aqui antes dele. Foi aí que eu comecei a gritar por ajuda, e os professores me viram e vocês chegaram”. Relatava o adolescente para os Buscadores que o encaravam preocupados e tomavam  anotações, até cortarem o silêncio:",
+   "“Teremos que reforçar a segurança dos arredores, os dois não vão desistir. E eles não são seres fáceis de lidar, você fez bem em evitar ficar no Mundano, mas agora precisamos pensar nos próximos passos. Infelizmente, você tá fodido.”"
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Espiritual",
+    "texto": [
+     "Vucub Camé soma seu Atributo Alma em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Metamorfose Constante",
+    "texto": [
+     "O corpo de Hun Camé  vive em um constante ciclo de estágios, descritos abaixo:",
+     "Corpo Vívido: Enquanto estiver neste estágio a criatura é invulnerável e não sofre Ferimentos nem Estresse. No final do seu turno, ela avança para o próximo estágio.",
+     "Corpo Idoso Adoecido: Este estágio não confere bônus e nem desvantagens para a criatura. No final do turno, ela avança para o próximo estágio",
+     "Corpo Cadavérico: Enquanto estiver neste estágio, a criatura recebe 1 Ferimento extra sempre fosse sofrê-lo. No final do turno, ela retorna para o estágio  de “Corpo Vívido”."
+    ]
+   },
+   {
+    "nome": "Diarquia",
+    "texto": [
+     "Enquanto Vucub Camé estiver em uma Cena de jogo com Hun Camé, ambos aumentam a Complexidade Máxima de Magia que podem conjurar em 1 categoria."
+    ]
+   },
+   {
+    "nome": "Subestimar o Inimigo",
+    "texto": [
+     "Vucub Camé acredita ser perfeito e gosta de mostrar que pode qualquer coisa. Testes com o propósito de enganar esta criatura ou para apelar a sua arrogância recebem +4 de bônus. Se Hun Camé estiver na mesma Cena, então ele também possui esta Aptidão."
+    ]
+   },
+   {
+    "nome": "Divindade",
+    "texto": [
+     "Vucub Camé possui +9 de Limite de Ferimento e +18 de Limite de Estresse (já calculado na ficha)."
+    ]
+   },
+   {
+    "nome": "Toque Necrosante",
+    "texto": [
+     "Essa criatura consegue apodrecer objetos inanimados ao ponto de inutilizá-los ou quebrá-los. Um objeto não encantando que entre em contato com a pele desta criatura é destruído. Vucub Camé pode suprimir esse efeito se desejar."
+    ]
+   },
+   {
+    "nome": "Orador",
+    "texto": [
+     "Vucub Camé aprendeu a Etmos e possui um Grimório com às Partículas:",
+     "Funções: Alterar (Al), Atacar/Ferir (Im), Empoderar (Em), Enfraquecer (In)",
+     "Objetos: Cadáver (Eva), Comida (Ibo), Sentidos (Una), Pessoa (Ivi), Alma (Ani)",
+     "Características: Venenox (Tox), Ilusão (Alui), Loucura (Mok), Visão (Ocul), Paladar (Gus), Som (Mul)",
+     "Complementos: Todos"
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Pancada (Ataque)",
+    "texto": [
+     "Vucub Camé realiza um Ataque Desarmado contra um alvo em até 1m de distância. Causa 3 Ferimentos numa Defesa Ineficaz. Se o alvo sofreu Ferimentos, um objeto não encantado que ela porta é considerado como se estivesse sob efeito da Aptidão “Toque Necrosante”."
+    ]
+   },
+   {
+    "nome": "(*)Cacofonia Sussurrante",
+    "texto": [
+     "Vucub Camé sussurra contra 1 alvo em até 30m de distância. A criatura afetada os ouve como inúmeras vozes ao mesmo tempo em sua mente. Enquanto ouvir os sussurros, todas suas magias acumulam +2 de Estresse. Ela também acumula tal Estresse sempre que realizar um Teste de Mente, ou de Habilidade. O efeito se encerra ao final do turno de Vucub Camé, mas ele pode utilizar sua Interação com o Ambiente para manter o efeito."
+    ]
+   }
+  ],
+  "variantes": [],
+  "arquetipos": "Malicioso, Impetuoso",
+  "ferimentos": 15,
+  "estresse": 30,
+  "complexidade": "Complexa",
+  "movimentacao": "10m",
+  "comunicacao": true,
+  "corpo": 2,
+  "mente": 5,
+  "alma": 8
+ },
+ {
+  "nome": "Kisim (Ah Puch)",
+  "ameaca": "Extrema",
+  "mitologia": [
+   "Kisim (Cizin ou Kisin), também chamado de Ah Puch, é o Deus Rei do Xibalba - o submundo da mitologia maia -, presidindo sobre a morte, destruição e decomposição. Seu nome faz referência a fedor e decomposição. Geralmente é retratado como um cadáver em avançado estado de decomposição com o esqueleto à mostra e adornos feitos de olhos humanos, plantas e metais amarrados no cabelo e tornozelos.",
+   "Kisim era conhecido também como um Deus da punição, que incinerava os vivos e amaldiçoava aqueles que ousavam trespassar suas terras no inframundo, do qual não podia sair. Assim utiliza corujas como mensageiras e símbolos. Ah Puch era temido por toda a cultura maia, e sua influência espalhou-se por diversas terras e sociedades, cada qual com suas representações dos mesmos conceitos."
+  ],
+  "emEtmos": [
+   "Kisim foi um dos primeiros Mundanos a ouvir e compreender os ecos do Diálogo Criador, numa época em que tais reverberações eram mais claras e intensas. Tornou-se um Orador Primordial, um ser com tamanha compreensão da Etmos cujas  palavras não constituíam magia, mas moldavam a realidade em si.",
+   "Rapidamente Kisim cresceu em poder e influência, conquistando até mesmo a morte, trazendo consigo temor e louvor de outros mundanos ignorantes à Etmos. Ele deixou de ser um Mundano comum, elevado a um status de Deus Fantástico. Templos erigidos em seu nome eram reconhecidos por jardins de uma flor mágica associada à tragédia, e assim eram evitados, criando diversos Santuários e garantindo que a hegemonia de seu poder não fosse contestada. No entanto, suas campanhas de conquista, tanto no Mundano quanto no Fantástico, tornavam-se cada vez mais brutais. Eventualmente uma coalizão de oradores ancestrais, com a ajuda de outros “Deuses”, conseguiram prender Kisim com uma poderosa magia.",
+   "A alma de Kisim ficaria para sempre aprisionada em seu corpo decadente, que agora jazia quilômetros abaixo da terra, em uma cratera selada por magia e soterrada por fortes terremotos. Ninguém jamais descobriu a localização do templo de Kisim, e talvez assim por melhor."
+  ],
+  "relatos": [
+   "“Eu o vi… Tenho certeza que vi. Um homem cadavérico que já há muito deveria ter morrido. Os locais me avisaram para não ir até o jardim, mas ignorei, parecia crendice. As flores eram lindas, com um sutil tom avermelhado, e brotavam de todos os lugares, até mesmo das vitórias régias no pequeno córrego. Mas quando toquei em uma delas, senti minha mente ser puxada para outro lugar. Uma espécie de caverna com um teto sem estrelas, e cheiro de morte. Lá eu ouvi sua voz, falando em um dialeto antigo que parecia comandar o próprio mundo. Pude perceber que ele estava aprisionado e com raiva. Suas palavras entraram em minha mente e senti uma profunda dor invadir meu corpo, enquanto minha mente e corpo queimavam. Todas minhas mentiras, mesmo as menores, gritavam em minha mente até a inconsciência chegar. Quando acordei, estava em uma sala ritualística do vilarejo dentro de um círculo de ossos e flores, com diversas oferendas ao meu redor. Disseram-me que aquele era um ritual de purificação, e que eu havia visto o Deus dos Mortos. Eu não sei se o que vi é verdade, ou se as plantas continham um potente alucinógeno, mas certamente jamais me aproximarei daquele jardim novamente”",
+   "- Relato de um historiador mundano, 1913."
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Espiritual",
+    "texto": [
+     "Kisim soma seu Atributo Alma em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Divindade",
+    "texto": [
+     "Some +30 em seu Limite de Ferimentos e +30 em seu Limite de Estresse (já contabilizado na ficha)."
+    ]
+   },
+   {
+    "nome": "Deus dos Mortos",
+    "texto": [
+     "Kisim possui domínio sobre forças da morte. Ele não sofre Ferimentos ou efeitos secundários de qualquer fonte que envolva energia necrótica, degradação de matéria ou controle de energia vital de qualquer forma. Se for submetido a um efeito desse tipo ele recupera 3 Ferimentos e 5 pontos de Estresse (mesmo se ele próprio for o causador)."
+    ]
+   },
+   {
+    "nome": "Prisão de Ossos",
+    "texto": [
+     "O espírito imortal de Kisim jaz aprisionado em seu corpo mortal. Ele não se beneficia de nenhum Descanso, e não pode recuperar Ferimentos ou Estresse, exceto por meio da sua Aptidão “Deus dos Mortos” ou “Jardim à Nicté”. Ele não pode se movimentar mais do que 1Km por dia, não pode se teleportar de nenhuma forma e não pode separar seu espírito de seu corpo. Nenhuma magia ou efeito conhecido é poderoso o bastante para quebrar sua prisão."
+    ]
+   },
+   {
+    "nome": "Jardim à Nicté",
+    "texto": [
+     "Kisim invoca um jardim de uma flor avermelhada conhecida como Nicté-Ha. O jardim estende-se em todas as direções do solo, crescendo também em superfícies verticais e líquidas por até 1Km. Sempre que outra criatura dentro do jardim sofrer Ferimentos, Kisim cura 1 Ferimento e 2 Pontos de Estresse."
+    ]
+   },
+   {
+    "nome": "Orador Primordial",
+    "texto": [
+     "O entendimento da Etmos de Kisim supera qualquer lógica e suas magias são consideradas efeitos naturais. Ele consegue naturalmente emular efeitos mágicos com base nas seguintes Partículas.",
+     "Funções: Ferir (Im), Alterar (Al), Controlar (Et), Enfraquecer (En), Destruir (As), Transmitir (Or), Aprisionar (Ar).",
+     "Objetos: Cadáver (Eva), Pessoa (Ivi), Alma (Ani), Flora (Ali), Abstrato (Ala), Terreno (Era), Elemento (Eli), Mente (Imu).",
+     "Características: Necrótico (Necro), Sangue (Hem), Terra (Mun), Escuridão (Ten), Emoção (Bhas), Água (Quan), Fogo (Ig), Visão (Ocul), Cheiro (Kar), Corpo (Phys).",
+     "Completos: Todos."
+    ]
+   },
+   {
+    "nome": "Sabedoria Antológica",
+    "texto": [
+     "Kisim sabe sempre que uma mentira é contada para ele. O mesmo é verdade caso tentem omitir informações ou enganá-lo com palavras."
+    ]
+   },
+   {
+    "nome": "(*)Deus Punitor",
+    "texto": [
+     "Kisim pode conjurar magias como opção à Interação com Ambiente se a ação envolver afetar uma criatura que tenha causado Ferimentos ou contado uma mentira na última semana."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Golpe de Macuahuitl",
+    "texto": [
+     "Realiza um ataque de arma contra 1 alvo em até 1m. Causa 3 Ferimentos numa Defesa Ineficaz. Se causar Ferimentos, os efeitos de qualquer Totem que o portador tenha são suprimidos até o final do seu próximo turno."
+    ]
+   },
+   {
+    "nome": "Flores da Morte",
+    "texto": [
+     "Essa Aptidão só pode ser utilizada se Kisim estiver dentro do Jardim à Nicté. Todas as criaturas dentro do Jardim definham. Elas realizam um Teste de Corpo Dificuldade 15. As que falharem sofrem 4 Ferimentos e acumulam 4 pontos de Estresse."
+    ]
+   },
+   {
+    "nome": "Incinerar",
+    "texto": [
+     "Realiza um ataque à distância contra 1 alvo em até 30m. Causa 7 Ferimentos numa Defesa Ineficaz"
+    ]
+   }
+  ],
+  "variantes": [],
+  "arquetipos": "Malicioso, Impetuoso",
+  "ferimentos": 40,
+  "estresse": 44,
+  "complexidade": "Milagre",
+  "movimentacao": "10m",
+  "comunicacao": true,
+  "corpo": 6,
+  "mente": 6,
+  "alma": 10
+ },
+ {
+  "nome": "Quetzalcoatl",
+  "ameaca": "Extrema",
+  "mitologia": [
+   "A “Serpente Emplumada” — na língua náuatle: Quetzalcoatl — tem seus primeiros relatos entre os astecas mas é uma das principais figuras de toda a mitologia mesoamericana, com contrapartidas em outras culturas como maias e incas.",
+   "Trata-se de uma entidade criadora do mundo, junto a várias outras, associada em diferentes histórias e culturas a diversos domínios como Céu, Aprendizado, Vegetação, Água, Terra, Estrelas, Noite, Morte, Renascimento, Morte, Ciência, Artesanato, Artes e Agricultura.",
+   "Há numerosos relatos históricos de cultos distintos à Serpente Emplumada, logo a concretude de sua materialidade cultural é plural, no entanto a importância dessa figura pela mesoamérica é fortemente representada."
+  ],
+  "emEtmos": [
+   "Quetzalcoatl é, literalmente, uma gigantesca serpente alada que existe desde tempos próximos do Diálogo Criador. Seu conhecimento e domínio sobre a Etmos é tamanho que suas palavras não são consideradas magias, mas sim efeitos naturais que alteram a realidade, tendo sido ele uma das principais figuras estudadas para criação e estruturação formal do idioma.",
+   "Quetzalcoatl é também a entidade que inspirou e diretamente conduziu a criação da segunda maior escola mágica da América Latina: Coatlus, mantendo residência nas selvas da escola até os dias atuais; às vezes participando de eventos e até ministrando aulas incrivelmente avançadas sobre oratória."
+  ],
+  "relatos": [
+   "No Mundano há diversos relatos sobre deuses e criaturas mitológicas baseadas em serpentes. Desde entidades de fertilidade até criaturas monstruosas e perigosas. Alguns controlam os ventos, outros cospem fogo, alguns até dizem de uma profecia sobre devorar o mundo. Boitatá, Yamata no Orochi, Yacumama, Jörmungandr, Apep, Nagas, Boiúna, Nüwa e até mesmo dragões, muitas são as formas e representações mitológicas mundanas das Serpentes Fantásticas. A verdade é que como tudo, ou quase tudo, do folclore Mundano tem lastro no Fantástico, e deveras há muitos espécimes de Serpentes Fantásticas do outro lado de um Portal do Meio. Então, talvez, a pergunta mais cabível seja, por que há tantas Serpentes Fantásticas? A minha teoria? Todas possuem o mesmo ancestral e, se posso dar-me o luxo da especulação, diria ser este: Quetzalcoatl.",
+   "- Texto introdutório de: “Serpentes Fantásticas e suas influências”"
+  ],
+  "tracos": [
+   {
+    "nome": "Combatente Físico",
+    "texto": [
+     "Quetzalcoatl soma seu Atributo Alma em rolagens de Ataque."
+    ]
+   },
+   {
+    "nome": "Divindade",
+    "texto": [
+     "Some +50 em seu Limite de Ferimentos e +50 em seu Limite de Estresse (já contabilizado na ficha)."
+    ]
+   },
+   {
+    "nome": "Orador Primordial",
+    "texto": [
+     "O entendimento da Etmos de Quetzalcoatl supera qualquer lógica e suas magias são consideradas efeitos naturais. Ele consegue naturalmente emular efeitos mágicos com base nas seguintes Partículas.",
+     "Funções: Invocar (Ev), Controlar (Et), Alterar (Al)",
+     "Objetos: Flora (Ora), Elemento (Eli), Terreno (Era), Tempo (Anu), Sentidos (Una), Mente (Imu), Clima (Ayu)",
+     "Características: Água (Quan), Terra (Mun), Luz (Lum), Escuridão (Ten), Necrótico (Necro), Fogo (Ig), Tecido (Tuni), Emoção (Bhas).",
+     "Completos: Todos"
+    ]
+   },
+   {
+    "nome": "Voo",
+    "texto": [
+     "Quetzalcoatl consegue se mover livremente pelo ar com sua velocidade normal."
+    ]
+   },
+   {
+    "nome": "Domínio",
+    "texto": [
+     "Quetzalcoatl não possui um ninho, possui um Domínio. Esse é caracterizado pelo espaço ocupado por qualquer sociedade de 100 ou mais pessoas que louvem a Serpente Alada como uma divindade ou entidade protetora, referenciados como “Seguidores da Serpente”. Toda a extensão territorial dessa comunidade é considerada um Domínio de Quetzalcoatl, que pode ter mais de um. Enquanto estiver em seu Domínio, Quetzalcoatl recebe um bônus de +2 em qualquer Teste que realizar e todo descanso é considerado como um descanso completo. Seguidores da Serpente também se beneficiam desses bônus enquanto estiverem dentro do Domínio."
+    ]
+   },
+   {
+    "nome": "Oferendas",
+    "texto": [
+     "Muitas criaturas e sociedades cultuam Quetzalcoatl, fazendo oferendas à grande Serpente Alada. Qualquer criatura pode fazer uma oferenda a Quetzalcoatl, que tem liberdade para aceitar ou recusar (escolha do Narrador).",
+     "Aceita: A criatura recebe a “Bênção da Serpente Alada”, e até o final do dia todos os Testes que fizer recebem +1 de bônus (esse bônus não se acumula com outras Oferendas).",
+     "Recusa: A criatura acumula 1 de Estresse por hora enquanto estiver dentro do Domínio de Quetzalcoatl."
+    ]
+   },
+   {
+    "nome": "Plumas do Deus Cobra",
+    "texto": [
+     "As plumas de Quetzalcoatl conferem-lhe alta resistência a efeitos mágicos. Seus Testes para resistir ser afetado por efeitos mágicos ganham +3 de bônus. Quetzalcoatl pode entregar suas Plumas para uma criatura que considere digna. A pluma de Quetzalcoatl é um item consumível que o portador pode drenar poder para tentar resistir a algum efeito mágico, ganhando +3 de bônus contra aquele efeito e destruindo a Pluma no processo. Quetzalcoatl pode conferir apenas 1 Pluma com tal propriedade mágica por dia."
+    ]
+   },
+   {
+    "nome": "Veneno do Tempo",
+    "texto": [
+     "Quetzalcoatl possui um veneno capaz de administrar através de suas presas. Uma criatura que entre em contato com o veneno de Quetzalcoatl envelhece rapidamente, sofrendo degradação muscular súbita. A criatura afetada deve realizar um Teste de Corpo Dificuldade 16. Se falhar sofre 4 Ferimentos e 6 de Estresse e envelhece 30 anos; se passar sofre 2 Ferimentos e 3 de Estresse e envelhece 5 anos."
+    ]
+   },
+   {
+    "nome": "Anfíbio",
+    "texto": [
+     "Quetzalcoatl consegue respirar em baixo d’água e nadar com sua velocidade normal."
+    ]
+   },
+   {
+    "nome": "Escalador",
+    "texto": [
+     "Quetzalcoatl consegue escalar superfícies verticais com sua velocidade normal."
+    ]
+   },
+   {
+    "nome": "Comunicação de Intenção",
+    "texto": [
+     "Quetzalcoatl consegue entender qualquer dialeto de comunicação, e se fazer entendido por qualquer ser."
+    ]
+   }
+  ],
+  "ataques": [
+   {
+    "nome": "Mordida",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 10m. Causa 5 Ferimentos numa Defesa Ineficaz e administra seu Veneno do Tempo."
+    ]
+   },
+   {
+    "nome": "(*)Criar Vácuo",
+    "texto": [
+     "Quetzalcoatl bate as asas com força e começa a voar, criando uma área de 10m de vácuo temporário ao redor de onde se encontrava. Criaturas pegas no vácuo devem realizar um Teste de Corpo Dificuldade 16. Se falharem são puxados para o centro da área de vácuo e sofrem 2 Ferimentos. Pode ser feito com Interação com Ambiente."
+    ]
+   },
+   {
+    "nome": "Golpe de Cauda",
+    "texto": [
+     "Realiza um ataque desarmado contra 1 alvo em até 20m. Causa 8 Ferimentos numa Defesa Ineficaz"
+    ]
+   }
+  ],
+  "variantes": [],
+  "arquetipos": "Amigável, Impetuoso, Bando",
+  "ferimentos": 64,
+  "estresse": 62,
+  "complexidade": "Milagre",
+  "movimentacao": "20m",
+  "comunicacao": true,
+  "corpo": 10,
+  "mente": 6,
+  "alma": 8
+ }
+]

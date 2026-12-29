@@ -99,11 +99,18 @@ Reinicie o Foundry e crie um mundo com o sistema **Etmos (Não-Oficial)**.
 
 ## Compêndios
 
+- **Etmos: Bestiário** — 36 atores prontos para arrastar para a cena: Fichas
+  Base, Oradores Genéricos, os exemplos Corpo Seco e Curupira, e o módulo
+  [Bestiário: Mesoamérica](https://mestrerafareis.substack.com/p/modulo-bestiario-mesoamerica-etmos),
+  de Rafa Reis e Cassio Junior (material indie). Nas criaturas do módulo, as
+  Aptidões marcadas com `[Variante]` são opcionais: apague as que não for usar.
+  Visível apenas para Mestre e Assistentes.
+
 Os compêndios ficam agrupados na pasta **ETMOS (SRD)** da barra lateral:
 
 - **Etmos: Habilidades (SRD)** — Práticas e Teóricas, com a subpasta Conhecimento.
 - **Etmos: Origens (SRD)** — Mundanas, Fantásticas e de ambos os mundos.
-- **Etmos: Aptidões de Antagonista (SRD)** — para montar criaturas.
+- **Etmos: Aptidões de Antagonista (SRD)** — 55 Aptidões e 18 Ataques da lista do livro, para montar criaturas.
 - **Etmos: Baralho de Partículas (SRD)** — deck com as 80 Partículas, usando a arte
   do baralho **"Etmos Spells"** distribuído gratuitamente pela Editora Balde Galáctico.
 - **Etmos: Macros** — macros úteis (ver Módulos recomendados abaixo).

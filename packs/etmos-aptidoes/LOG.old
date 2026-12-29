@@ -1,3 +1,15 @@
-2026/07/07-15:57:13.495 2e84 Recovering log #8
-2026/07/07-15:57:13.501 2e84 Delete type=0 #8
-2026/07/07-15:57:13.502 2e84 Delete type=3 #6
+2026/12/29-13:48:10.635 4f10 Recovering log #55
+2026/12/29-13:48:10.639 4f10 Delete type=0 #55
+2026/12/29-13:48:10.640 4f10 Delete type=3 #18
+2026/12/29-13:48:10.683 278 Level-0 table #61: started
+2026/12/29-13:48:10.685 278 Level-0 table #61: 16505 bytes OK
+2026/12/29-13:48:10.687 278 Delete type=0 #59
+2026/12/29-13:48:10.687 278 Manual compaction at level-0 from '!folders!etmosfolaptataq0' @ 72057594037927935 : 1 .. '!items!etmosapt00000073' @ 0 : 0; will stop at (end)
+2026/12/29-13:48:10.687 278 Manual compaction at level-1 from '!folders!etmosfolaptataq0' @ 72057594037927935 : 1 .. '!items!etmosapt00000073' @ 0 : 0; will stop at '!items!etmosapt00000073' @ 180 : 1
+2026/12/29-13:48:10.687 278 Compacting 1@1 + 1@2 files
+2026/12/29-13:48:10.690 278 Generated table #62@1: 75 keys, 16505 bytes
+2026/12/29-13:48:10.691 278 Compacted 1@1 + 1@2 files => 16505 bytes
+2026/12/29-13:48:10.692 278 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/29-13:48:10.692 278 Delete type=2 #57
+2026/12/29-13:48:10.693 278 Delete type=2 #61
+2026/12/29-13:48:10.694 278 Manual compaction at level-1 from '!items!etmosapt00000073' @ 180 : 1 .. '!items!etmosapt00000073' @ 0 : 0; will stop at (end)

@@ -13,9 +13,9 @@ const { HTMLField, NumberField, SchemaField, StringField, BooleanField } = found
 /*  Helpers                                     */
 /* -------------------------------------------- */
 
-const atributo = (initial = 1) =>
+const atributo = (initial = 1, max = 6) =>
   new SchemaField({
-    value: new NumberField({ required: true, integer: true, min: 0, max: 6, initial })
+    value: new NumberField({ required: true, integer: true, min: 0, max, initial })
   });
 
 const recurso = (max = 4) =>
@@ -219,11 +219,17 @@ export class NpcDataModel extends BaseActorModel {
   static defineSchema() {
     return {
       ...super.defineSchema(),
+      // Criaturas podem passar de 6 (ex.: divindades do Bestiário)
+      attributes: new SchemaField({
+        corpo: atributo(1, 20),
+        mente: atributo(1, 20),
+        alma: atributo(1, 20)
+      }),
       details: new SchemaField({
         fichaBase: new StringField({
           required: true,
           initial: "Simples",
-          choices: ["Simples", "Intermediária", "Avançada", "Orador"]
+          choices: ["Simples", "Intermediária", "Avançada", "Orador", "Bestiário"]
         }),
         movimentacao: new StringField({ required: true, blank: true, initial: "6m" }),
         comunicacao: new BooleanField({ required: true, initial: false }),
@@ -238,7 +244,11 @@ export class NpcDataModel extends BaseActorModel {
     super.prepareDerivedData();
     if (this.details.limitesAutomaticos) {
       const ajustes = this._ajustesDeLimite();
-      this.resources.ferimentos.max = Math.max(0, 4 + Math.floor(this.attributes.corpo.value / 2) + ajustes.ferimentos);
+      // Criatura: Limite de Ferimentos = 4 + Corpo (livro, "Criando do Zero").
+      // NPC Orador segue a ficha de Personagem: 4 + metade do Corpo.
+      const corpo = this.attributes.corpo.value;
+      const bonusCorpo = this.details.fichaBase === "Orador" ? Math.floor(corpo / 2) : corpo;
+      this.resources.ferimentos.max = Math.max(0, 4 + bonusCorpo + ajustes.ferimentos);
       this.resources.estresse.max = Math.max(0, 4 + this.attributes.alma.value + ajustes.estresse);
       this.fadiga = this._derivarFadiga();
       this.consciencia = this._derivarConsciencia();
