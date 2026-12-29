@@ -1,0 +1,135 @@
+/*
+ * "Ficha Oficial": reproduz o PDF oficial. A folha é desenhada em 1600 x 2263
+ * e exibida com zoom 0.5. Fundos gerados por tools/build-ficha-bg.mjs.
+ */
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English&family=IM+Fell+English+SC&family=Merriweather:wght@300;400;700&display=swap");
+
+.etmos-ficha-papel .folha {
+  --tinta: #3f2b40;
+  --cinza: #857786;
+  --titulo: "IM Fell English", "Georgia", serif;
+  --texto: "Merriweather", "Georgia", serif;
+  position: relative;
+  width: 1600px;
+  height: 2263px;
+  margin: 0 auto;
+  zoom: 0.5;
+  color: var(--tinta);
+  background: center / 100% 100% no-repeat;
+  font-family: var(--texto);
+}
+.etmos-ficha-papel .folha-1 { background-image: url("../assets/ficha/pagina1.svg"); }
+.etmos-ficha-papel .folha-2 { background-image: url("../assets/ficha/pagina2.svg"); }
+
+.etmos-ficha-papel .folha :is(span, a, label, h1, ol, .nivel, input, textarea, button) {
+  position: absolute;
+  margin: 0;
+  box-sizing: border-box;
+  line-height: 1.2;
+}
+.etmos-ficha-papel .folha a { color: var(--tinta); cursor: pointer; }
+
+.etmos-ficha-papel .folha .titulo {
+  font: 52px/1.1 var(--titulo);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--tinta);
+  border: 0;
+  white-space: nowrap;
+}
+.etmos-ficha-papel .folha .rotulo {
+  font: 31px/1.2 var(--titulo);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.etmos-ficha-papel .folha .rotulo.direita { text-align: right; font-size: 29px; line-height: 43px; }
+.etmos-ficha-papel .folha .sub { font: 32px/1.2 var(--titulo); white-space: nowrap; }
+.etmos-ficha-papel .folha .sub.ativo { text-shadow: 0 0 1px currentColor, 0 0 1px currentColor; }
+.etmos-ficha-papel .folha .nota { font: 300 22px/20.5px var(--texto); color: var(--cinza); white-space: nowrap; }
+.etmos-ficha-papel .folha .centro { text-align: center; }
+.etmos-ficha-papel .folha .zero { font: 52px/1 var(--titulo); }
+.etmos-ficha-papel .folha .mais { font: 700 52px/1 var(--texto); white-space: nowrap; }
+.etmos-ficha-papel .folha .mais small { font-size: 24px; }
+.etmos-ficha-papel .folha .alerta { font: 700 24px/40px var(--texto); color: #8b1e2d; text-transform: uppercase; }
+
+.etmos-ficha-papel .folha .logo {
+  left: 1110px;
+  top: 165px;
+  width: 345px;
+  height: 128px;
+  background-color: var(--tinta);
+  mask: url("../assets/etmos-logo.png") center / contain no-repeat;
+}
+
+/* Campos: o retângulo claro já está no fundo; o input fica transparente */
+.etmos-ficha-papel .folha :is(input.campo, textarea.campo, input.eixo) {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  color: var(--tinta);
+  font: 30px var(--texto);
+  padding: 4px 14px;
+  resize: none;
+}
+.etmos-ficha-papel .folha input.curto { top: 525px; width: 80px; height: 55px; padding: 0; text-align: center; }
+.etmos-ficha-papel .folha .valor { width: 96px; height: 55px; padding: 0; text-align: center; font: 700 32px/55px var(--texto); }
+.etmos-ficha-papel .folha input.valor { font: 700 32px var(--texto); padding: 0; }
+.etmos-ficha-papel .folha input[type="number"] { appearance: textfield; }
+.etmos-ficha-papel .folha input[type="number"]::-webkit-inner-spin-button { appearance: none; }
+
+.etmos-ficha-papel .folha .quadrado { width: 38px; height: 34px; background: #f4f0f6; border-radius: 2px; }
+.etmos-ficha-papel .folha .quadrado.cheio { background: var(--tinta); }
+.etmos-ficha-papel .folha a.quadrado:hover { box-shadow: 0 0 0 3px var(--tinta); }
+
+.etmos-ficha-papel .folha .subir-nivel {
+  left: 1140px; top: 1284px; width: 290px; height: 56px;
+  font: 30px var(--titulo);
+  background: var(--tinta); color: #f4f0f6; border: 0;
+}
+
+/* Quadros de itens */
+.etmos-ficha-papel .folha .adicionar { font: 700 36px/1.1 var(--texto); opacity: 0.55; }
+.etmos-ficha-papel .folha .adicionar:hover { opacity: 1; }
+.etmos-ficha-papel .folha ol.quadro {
+  width: 612px; height: 228px;
+  padding: 10px 16px;
+  list-style: none;
+  overflow-y: auto;
+}
+.etmos-ficha-papel .folha .quadro .item { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; margin: 0 0 4px; }
+.etmos-ficha-papel .folha .quadro .item :is(a, span) { position: static; }
+.etmos-ficha-papel .folha .quadro .item-nome { flex: 1; font-size: 27px; }
+.etmos-ficha-papel .folha .quadro .item-controls { display: flex; gap: 12px; font-size: 22px; opacity: 0.6; }
+.etmos-ficha-papel .folha .quadro .item-descricao { display: none; flex-basis: 100%; font-size: 23px; color: var(--cinza); }
+.etmos-ficha-papel .folha .quadro .item.expanded .item-descricao { display: block; }
+
+/* Conceito: eixos de valores */
+.etmos-ficha-papel .folha input.eixo { width: 160px; height: 40px; padding: 0; text-align: center; font-size: 24px; border-bottom: 3px solid var(--tinta); }
+.etmos-ficha-papel .folha input.eixo-pos { width: 210px; height: 24px; background: transparent; border: 0; box-shadow: none; accent-color: var(--tinta); appearance: none; }
+.etmos-ficha-papel .folha input.eixo-pos::-webkit-slider-runnable-track { background: transparent; border: 0; }
+.etmos-ficha-papel .folha input.eixo-pos::-webkit-slider-thumb { appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--tinta); }
+
+/* Grimório */
+.etmos-ficha-papel .folha .cabecalho { font: 700 26px/1.2 var(--texto); text-transform: uppercase; white-space: nowrap; }
+.etmos-ficha-papel .folha .particula { display: flex; align-items: center; height: 34px; font-size: 27px; font-weight: 300; white-space: nowrap; cursor: pointer; }
+.etmos-ficha-papel .folha .particula span { position: static; }
+.etmos-ficha-papel .folha .particula input {
+  position: static; appearance: none; flex: none;
+  width: 24px; height: 24px; margin: 0 14px 0 0;
+  background: #f4f0f6; border: 0; border-radius: 1px; cursor: pointer;
+}
+.etmos-ficha-papel .folha .particula input::before,
+.etmos-ficha-papel .folha .particula input::after { content: none; }
+.etmos-ficha-papel .folha .particula input:checked { background: var(--tinta); }
+
+.etmos-ficha-papel .folha .nivel { font-size: 27px; font-weight: 300; line-height: 33px; white-space: nowrap; }
+.etmos-ficha-papel .folha .nivel strong { display: block; font-weight: 700; }
+.etmos-ficha-papel .folha .complemento { position: relative; display: block; height: 33px; cursor: pointer; }
+.etmos-ficha-papel .folha .complemento input { opacity: 0; width: 1px; height: 1px; }
+.etmos-ficha-papel .folha .complemento span { position: static; }
+.etmos-ficha-papel .folha .complemento input:checked + span { background: var(--tinta); color: #f4f0f6; }
+.etmos-ficha-papel .folha .complemento input:focus-visible + span { outline: 3px solid var(--tinta); }
+
+/* Aba Extras */
+.etmos-ficha-papel .extras-retrato { text-align: center; }
+.etmos-ficha-papel .extras-retrato img { width: 140px; height: 140px; object-fit: cover; }

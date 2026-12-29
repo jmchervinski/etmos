@@ -39,6 +39,13 @@ com o Foundry **v13** e **v14**.
 - **Compêndios do SRD**: Habilidades (Práticas e Teóricas), Origens (Mundanas e
   Fantásticas), Aptidões de Antagonista e um **baralho de Partículas** (80 cartas).
 
+### Ficha Oficial
+
+Além da ficha padrão, personagens podem usar a **Ficha Oficial (ETMOS)**, que
+reproduz o layout das duas páginas do PDF oficial. Para trocar, abra o menu da
+janela do personagem, escolha **Configurar Ficha** e selecione-a. As fontes vêm do
+Google Fonts (sem internet, usa-se uma serifada local).
+
 ## Mecânicas do SRD ETMOS 1.1 implementadas
 
 | Regra (SRD) | Implementação |

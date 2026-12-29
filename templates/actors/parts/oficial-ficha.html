@@ -1,0 +1,104 @@
+<div class="tab oficial-ficha {{tab.cssClass}}" data-group="primary" data-tab="ficha">
+<div class="folha folha-1">
+  <h1 class="titulo" style="left:175px;top:190px">Ficha de Personagem</h1>
+  <span class="logo" role="img" aria-label="ETMOS RPG"></span>
+
+  <span class="rotulo" style="left:175px;top:345px">Nome do Jogador:</span>
+  <input class="campo" type="text" name="system.jogador" value="{{system.jogador}}" style="left:546px;top:333px;width:912px;height:55px" />
+  <span class="rotulo" style="left:175px;top:424px">Nome do Personagem:</span>
+  <input class="campo" type="text" name="name" value="{{actor.name}}" style="left:613px;top:418px;width:845px;height:54px" />
+
+  <span class="rotulo" style="left:172px;top:532px">Ano Escolar:</span>
+  <input class="campo curto" type="text" name="system.details.anoEscolar" value="{{system.details.anoEscolar}}" style="left:418px" />
+  <span class="rotulo" style="left:525px;top:532px">Idade:</span>
+  <input class="campo curto" type="number" name="system.details.idade" value="{{system.details.idade}}" style="left:661px" />
+  <span class="rotulo" style="left:769px;top:532px">Nível:</span>
+  <input class="campo curto" type="number" name="system.details.nivel" value="{{system.details.nivel}}" min="1" max="6" style="left:907px" />
+  <span class="rotulo" style="left:1012px;top:532px">Dados de Empenho:</span>
+  <input class="campo curto" type="number" name="system.empenho.dados" value="{{system.empenho.dados}}" min="0" style="left:1382px" />
+
+  {{!-- Atributos: o nome rola 2d6 + atributo --}}
+  <span class="rotulo" style="left:219px;top:628px">Atributos</span>
+  {{#each atributosView as |attr|}}
+  <a class="sub rolavel" data-action="rollAttribute" data-attribute="{{attr.key}}" data-label="Teste de {{attr.label}}"
+     title="Rolar 2d6 + {{attr.label}}" style="left:220px;top:{{attr.yRotulo}}px">{{attr.label}}</a>
+  {{#each attr.pips as |p|}}
+  <a class="quadrado {{#if p.filled}}cheio{{/if}}" data-action="pipClick" data-path="system.attributes.{{attr.key}}.value"
+     data-value="{{p.value}}" title="{{attr.label}} {{p.value}}" style="left:{{p.x}}px;top:{{attr.y}}px"></a>
+  {{/each}}
+  {{/each}}
+
+  {{!-- Estados de Fadiga: cada quadrado é 1 ponto de Estresse acima do Limite --}}
+  <span class="rotulo" style="left:680px;top:630px">Estados de Fadiga</span>
+  <span class="sub centro {{#if (eq system.fadiga "Cansado")}}ativo{{/if}}" style="left:784px;top:716px;width:200px">Cansado</span>
+  <span class="nota centro" style="left:786px;top:750px;width:200px">+1 Ferimento</span>
+  <span class="sub {{#if (eq system.fadiga "Esgotado")}}ativo{{/if}}" style="left:1037px;top:652px">Esgotado</span>
+  <span class="nota" style="left:1036px;top:692px">+1 Ferimento,<br>Para magias não triviais = Role 2d6,<br>Compare o resultado ao valor de corpo +3.<br>(abaixo disso tá tranquilo; acima, você morre)</span>
+  <span class="zero" style="left:712px;top:803px">O</span>
+  {{#each fadigaView as |f|}}
+  <a class="quadrado {{#if f.filled}}cheio{{/if}}" data-action="pipClick" data-path="system.resources.estresse.value"
+     data-value="{{f.valor}}" title="{{f.n}} acima do Limite" style="left:{{f.x}}px;top:811px"></a>
+  {{/each}}
+  <span class="mais" style="left:1220px;top:797px">+{{#if fadigaExtra}}<small>{{fadigaExtra}}</small>{{/if}}</span>
+  <span class="sub {{#if (eq system.fadiga "Normal")}}ativo{{/if}}" style="left:677px;top:873px">Normal</span>
+  <span class="sub {{#if (eq system.fadiga "Exausto")}}ativo{{/if}}" style="left:1028px;top:873px">Exausto</span>
+  <span class="nota" style="left:1031px;top:908px">+1 Ferimento,<br>Para magias não triviais = Role 2d6,<br>Compare o resultado ao valor de corpo +4.<br>(abaixo disso tá tranquilo; acima, a magia falha)</span>
+
+  {{!-- Ferimentos e Estresse: acumulado | limite --}}
+  <span class="rotulo" style="left:175px;top:1034px">Limite de Ferimentos</span>
+  <input class="campo valor" type="number" min="0" name="system.resources.ferimentos.value" value="{{system.resources.ferimentos.value}}" title="Ferimentos acumulados" style="left:176px;top:1082px" />
+  <a class="valor limite" data-action="editarLimites" title="Limite (clique para ajustar)" style="left:301px;top:1082px">{{system.resources.ferimentos.max}}</a>
+  <span class="nota" style="left:425px;top:1085px">4 + 1 para cada 2<br>pontos de Corpo</span>
+  {{#unless (eq system.consciencia "Consciente")}}
+  <span class="alerta" style="left:425px;top:1034px">{{system.consciencia}}</span>
+  {{/unless}}
+  <span class="rotulo" style="left:175px;top:1157px">Estresse Acumulado</span>
+  <input class="campo valor" type="number" min="0" name="system.resources.estresse.value" value="{{system.resources.estresse.value}}" title="Estresse acumulado" style="left:176px;top:1205px" />
+  <a class="valor limite" data-action="editarLimites" title="Limite (clique para ajustar)" style="left:301px;top:1205px">{{system.resources.estresse.max}}</a>
+  <span class="nota" style="left:425px;top:1209px">Limite de Estresse<br>= 4 + Alma</span>
+
+  {{!-- Complexidade Máxima: derivada de Mente --}}
+  <span class="rotulo direita" style="right:147px;top:1008px">Complexidade<br>Maxima de Mágia</span>
+  <span class="sub" style="left:754px;top:1053px">Regular</span>
+  <span class="sub" style="left:922px;top:1053px">Complexo</span>
+  <span class="zero" style="left:734px;top:1113px">O</span>
+  {{#each complexPips as |c|}}
+  <span class="quadrado fixo {{#if c.filled}}cheio{{/if}}" style="left:{{c.x}}px;top:1125px"></span>
+  {{/each}}
+  <span class="sub" style="left:704px;top:1199px">Trivial</span>
+  <span class="sub" style="left:849px;top:1199px">Difícil</span>
+  <span class="sub" style="left:1001px;top:1199px">Milagre</span>
+
+  {{!-- Marcos de Crescimento --}}
+  <span class="rotulo" style="left:218px;top:1294px">Marcos de Crescimento</span>
+  {{#each marcosView as |m|}}
+  <span class="sub" style="left:{{m.x}}px;top:1356px">{{m.label}}</span>
+  {{#each m.pips as |p|}}
+  <a class="quadrado {{#if p.filled}}cheio{{/if}}" data-action="pipClick" data-path="system.marcos.{{m.key}}"
+     data-value="{{p.value}}" title="{{m.label}} {{p.value}}" style="left:{{p.x}}px;top:1403px"></a>
+  {{/each}}
+  {{/each}}
+  {{#if podeSubirNivel}}
+  <button type="button" class="subir-nivel" data-action="subirNivel">Subir de nível</button>
+  {{/if}}
+
+  {{#each quadros as |q|}}
+  <span class="rotulo" style="left:{{q.x}}px;top:{{q.yRotulo}}px">{{q.titulo}}</span>
+  <a class="adicionar" data-action="itemCreate" data-type="{{q.tipo}}" {{#if q.categoria}}data-categoria="{{q.categoria}}"{{/if}}
+     title="Adicionar" style="left:{{q.xMais}}px;top:{{q.yRotulo}}px">+</a>
+  <ol class="quadro" style="left:{{q.x}}px;top:{{q.y}}px">
+    {{#each q.itens as |item|}}
+    <li class="item" data-item-id="{{item.id}}">
+      <a class="item-nome" data-action="itemExpand" title="Mostrar/ocultar descrição">{{item.name}}</a>
+      <span class="item-controls">
+        <a data-action="itemChat" title="Enviar para o chat"><i class="fas fa-comment"></i></a>
+        <a data-action="itemEdit" title="Editar"><i class="fas fa-edit"></i></a>
+        <a data-action="itemDelete" title="Excluir"><i class="fas fa-trash"></i></a>
+      </span>
+      <div class="item-descricao">{{{item.system.description}}}</div>
+    </li>
+    {{/each}}
+  </ol>
+  {{/each}}
+</div>
+</div>

@@ -6,6 +6,7 @@
 import { EtmosActor } from "./documents/actor.mjs";
 import { EtmosItem } from "./documents/item.mjs";
 import { EtmosCharacterSheet } from "./sheets/character-sheet.mjs";
+import { EtmosOfficialSheet } from "./sheets/official-sheet.mjs";
 import { EtmosNpcSheet } from "./sheets/npc-sheet.mjs";
 import { EtmosFamiliarSheet } from "./sheets/familiar-sheet.mjs";
 import { EtmosItemSheet } from "./sheets/item-sheet.mjs";
@@ -91,6 +92,10 @@ Hooks.once("init", async function () {
   const { DocumentSheetConfig } = foundry.applications.apps;
   DocumentSheetConfig.registerSheet(Actor, "etmos", EtmosCharacterSheet, {
     types: ["character"], makeDefault: true, label: "ETMOS.SheetCharacter"
+  });
+  // Alternativa visual idêntica ao PDF oficial (escolhida em "Configurar Ficha")
+  DocumentSheetConfig.registerSheet(Actor, "etmos", EtmosOfficialSheet, {
+    types: ["character"], makeDefault: false, label: "ETMOS.SheetOfficial"
   });
   DocumentSheetConfig.registerSheet(Actor, "etmos", EtmosNpcSheet, {
     types: ["npc"], makeDefault: true, label: "ETMOS.SheetNpc"

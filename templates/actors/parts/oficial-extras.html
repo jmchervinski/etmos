@@ -1,0 +1,53 @@
+<div class="tab oficial-extras {{tab.cssClass}}" data-group="primary" data-tab="extras">
+  <div class="extras-retrato">
+    <img class="profile-img" src="{{actor.img}}" data-action="editImage" data-edit="img" title="Trocar retrato" />
+  </div>
+
+  <fieldset class="bloco-oficial descanso-box">
+    <legend>Descanso e Recuperação</legend>
+    <div class="descanso-opcoes">
+      <label class="checkbox"><input type="checkbox" class="descanso-tratamento" /> Com Tratamento Médico (−2 Ferimentos adicionais)</label>
+      <label class="checkbox"><input type="checkbox" class="descanso-fora" /> Fora do mundo de origem</label>
+    </div>
+    <div class="descanso-botoes">
+      <button type="button" data-action="descansoParcial">Descanso Parcial (−1 Fer., −3 Estr.)</button>
+      <button type="button" data-action="descansoCompleto">Descanso Completo (−2 Fer., zera Estr.)</button>
+    </div>
+  </fieldset>
+
+  {{#if moduloFamiliares}}
+  <fieldset class="bloco-oficial familiar-box">
+    <legend>Familiar (Pacto)</legend>
+    <div class="conjuracao-linha">
+      <label>Familiar vinculado
+        <select name="system.familiar">
+          <option value="">—</option>
+          {{#each familiares as |f|}}<option value="{{f.id}}" {{#if f.selected}}selected{{/if}}>{{f.name}}</option>{{/each}}
+        </select>
+      </label>
+      <button type="button" data-action="conjurarViaFamiliar">Conjurar através do Familiar (+1 Estresse)</button>
+    </div>
+  </fieldset>
+  {{/if}}
+
+  {{#if moduloProezas}}
+  <fieldset class="bloco-oficial proezas-box">
+    <legend>Proezas &amp; Rudimentos</legend>
+    <div class="rudimentos-grid">
+      {{#each rudimentosView as |r|}}
+      <label class="particula-check"><input type="checkbox" name="system.rudimentos.{{r.id}}" {{#if r.checked}}checked{{/if}} /> {{r.nome}}</label>
+      {{/each}}
+    </div>
+    <div class="conjuracao-linha"><button type="button" data-action="rollProeza">Teste de Proeza</button></div>
+  </fieldset>
+  {{/if}}
+
+  <div class="quadro-oficial">
+    {{> "systems/etmos/templates/actors/parts/actor-itens.html" titulo="Partículas personalizadas (Treinamento Mágico etc.)" tipo="particula" itens=itemsByType.particula}}
+  </div>
+
+  <fieldset class="bloco-oficial">
+    <legend>Anotações</legend>
+    {{editor enrichedNotes target="system.notes" button=true engine="prosemirror" editable=editable}}
+  </fieldset>
+</div>

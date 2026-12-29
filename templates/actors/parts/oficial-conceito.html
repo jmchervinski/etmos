@@ -1,0 +1,46 @@
+<div class="tab oficial-conceito {{tab.cssClass}}" data-group="primary" data-tab="conceito">
+<div class="folha folha-2">
+  <h1 class="titulo" style="left:171px;top:192px">Conceito</h1>
+  <span class="logo" role="img" aria-label="ETMOS RPG"></span>
+
+  <span class="rotulo" style="left:170px;top:340px">Básico:</span>
+  <textarea class="campo" name="system.conceito.basico" style="left:173px;top:392px;width:635px;height:96px">{{system.conceito.basico}}</textarea>
+  <span class="rotulo" style="left:170px;top:507px">Aparência:</span>
+  <textarea class="campo" name="system.conceito.aparencia" style="left:173px;top:561px;width:635px;height:97px">{{system.conceito.aparencia}}</textarea>
+  <span class="rotulo" style="left:170px;top:681px">Valores e Comportamento:</span>
+  <span class="rotulo" style="left:834px;top:340px">Pontos de Importância:</span>
+  <textarea class="campo" name="system.conceito.pontosImportancia" style="left:834px;top:392px;width:635px;height:264px">{{system.conceito.pontosImportancia}}</textarea>
+  <span class="rotulo" style="left:834px;top:681px">Futuro:</span>
+  <textarea class="campo" name="system.conceito.futuro" style="left:834px;top:732px;width:635px;height:142px">{{system.conceito.futuro}}</textarea>
+
+  {{#each eixos as |e|}}
+  <input class="eixo" type="text" name="system.conceito.eixo{{e.n}}esq" value="{{e.esq}}" style="left:200px;top:{{e.y}}px" />
+  <input class="eixo-pos" type="range" name="system.conceito.eixo{{e.n}}pos" value="{{e.pos}}" min="0" max="100" style="left:385px;top:{{e.yPos}}px" />
+  <input class="eixo" type="text" name="system.conceito.eixo{{e.n}}dir" value="{{e.dir}}" style="left:622px;top:{{e.y}}px" />
+  {{/each}}
+
+  <h1 class="titulo" style="left:173px;top:915px">Grimório</h1>
+  {{#each colunas as |col|}}
+  {{#if col.titulo}}<span class="cabecalho" style="left:{{col.x}}px;top:1005px">{{col.titulo}}</span>{{/if}}
+  {{#each col.itens as |p|}}
+  <label class="particula" style="left:{{col.x}}px;top:{{p.y}}px">
+    <input type="checkbox" name="system.grimorio.{{p.id}}" {{#if p.checked}}checked{{/if}} />
+    <span>{{p.nome}} ({{p.abrev}})</span>
+  </label>
+  {{/each}}
+  {{/each}}
+
+  <span class="cabecalho" style="left:224px;top:1779px">Complementos</span>
+  {{#each niveis as |n|}}
+  <div class="nivel" style="left:{{n.x}}px;top:1838px">
+    <strong>{{n.nivel}}º Nível</strong>
+    {{#each n.itens as |p|}}
+    <label class="complemento">
+      <input type="checkbox" name="system.grimorio.{{p.id}}" {{#if p.checked}}checked{{/if}} />
+      <span>{{p.nome}} ({{p.abrev}})</span>
+    </label>
+    {{/each}}
+  </div>
+  {{/each}}
+</div>
+</div>
